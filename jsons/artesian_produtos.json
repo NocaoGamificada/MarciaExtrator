@@ -1,0 +1,4298 @@
+[
+  {
+    "Nome": "ANGEL I",
+    "Codigo": "C3354",
+    "Dimensoes": "LAP: 52cm x 82cm x 60cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 533,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 662,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 692,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 787,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_5_C3354.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ANGEL I",
+    "Codigo": "B3354",
+    "Dimensoes": "LAP: 45cm x 105cm x 56cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 692,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 862,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 900,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.023,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_5_B3354.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LAP: 45cm x 105cm x 56cm ANGEL II",
+    "Codigo": "C3355",
+    "Dimensoes": "LAP: 52cm x 82cm x 60cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 692,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 862,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 900,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.023,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_5_C3355.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ANGEL II",
+    "Codigo": "B3355",
+    "Dimensoes": "LAP: 45cm x 103cm x 56cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 901,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.118,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 1.169,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.331,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_5_B3355.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ANGEL METAL",
+    "Codigo": "C3356",
+    "Dimensoes": "LAP: 52cm x 82cm x 60cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 453,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 563,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_5_C3356.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LAP: 52cm x 82cm x 60cm ANGEL METAL",
+    "Codigo": "B3356",
+    "Dimensoes": "LAP: 45cm x 105cm x 56cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 588,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 732,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_5_B3356.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ARCO",
+    "Codigo": "CM1223",
+    "Dimensoes": "LAP: 45,5cm x 82cm x 45cm",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA MADEIRA",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 419,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 566,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 578,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_6_CM1223.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ARCO",
+    "Codigo": "BM1270",
+    "Dimensoes": "LAP: 45cm x 104cm x 52cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 545,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 736,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 752,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_6_BM1270.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BETINA",
+    "Codigo": "CM1240",
+    "Dimensoes": "LAP: 59cm x 79cm x 53cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "MADEIRA MACIÇA",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 654,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "MADEIRA MACIÇA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 757,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TONALIZADA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 782,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TONALIZADA",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 892,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_6_CM1240.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BETINA",
+    "Codigo": "BM1240",
+    "Dimensoes": "LAP: 47cm x 103cm x 58cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA",
+        "Encosto": "MADEIRA",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 469,00"
+      },
+      {
+        "Estrutura": "MADEIRA",
+        "Encosto": "MADEIRA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 620,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TONALIZADA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 662,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TONALIZADA",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.162,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_6_BM1240.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ECO LEQUE",
+    "Codigo": "CM1214",
+    "Dimensoes": "LAP: 46cm x 79cm x 47cm",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA MADEIRA",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 311,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 362,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 391,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_6_CM1214.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ECO LEQUE",
+    "Codigo": "BM1274",
+    "Dimensoes": "LAP: 45cm x 101cm x 43cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 403,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 472,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 508,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_7_BM1274.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FORMA *",
+    "Codigo": "C3079",
+    "Dimensoes": "LAP: 39cm x 79cm x 53cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 380,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 515,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 796,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 669,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 796,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 1.067,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_7_C3079.jpg",
+    "PrazoEntrega": "LAP: 39cm x 79cm x 53cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FORMA",
+    "Codigo": "B3079",
+    "Dimensoes": "LAP: 45cm x 100cm x 50cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 495,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 671,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 1.035,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 868,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.034,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 1.387,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_7_B3079.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FORMA METAL",
+    "Codigo": "C3078",
+    "Dimensoes": "LAP: 39cm x 79cm x 53cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 429,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 471,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 634,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "AÇO INOX",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 834,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "AÇO INOX",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 876,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "AÇO INOX",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 980,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_8_C3078.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FORMA METAL",
+    "Codigo": "B3078",
+    "Dimensoes": "LAP: 52cm x 100cm x 50cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 558,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 612,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 824,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 1.085,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.140,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "FÓRMICA TS",
+        "PrecoVarejo": "R$ 1.274,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_8_B3078.jpg",
+    "PrazoEntrega": "LAP: 52cm x 100cm x 50cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LASSO",
+    "Codigo": "C3343",
+    "Dimensoes": "LAP: 49cm x 86cm x 57cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 426,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 587,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_8_C3343.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MEDALHÃO",
+    "Codigo": "CM1220",
+    "Dimensoes": "LAP: 47cm x 83cm x 48cm",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA MADEIRA",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 429,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 587,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 600,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_8_CM1220.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MEDALHÃO",
+    "Codigo": "BM1275",
+    "Dimensoes": "LAP: 48cm x 111cm x 52cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 558,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 763,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 780,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_9_BM1275.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MELT",
+    "Codigo": "C3723",
+    "Dimensoes": "LAP: 53cm x 80cm x 56cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 376,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 558,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 514,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 519,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 604,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 735,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 714,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 717,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_9_C3723.jpg",
+    "PrazoEntrega": "LAP: 53cm x 80cm x 56cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MITTE",
+    "Codigo": "C3610",
+    "Dimensoes": "LAP: 51cm x 83cm x 55cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 380,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 415,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 640,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 675,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_9_C3610.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MITTE",
+    "Codigo": "B3610",
+    "Dimensoes": "LAP: 45cm x 105cm x 49cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 495,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 540,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 833,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 878,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_9_B3610.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ARC",
+    "Codigo": "CM1237",
+    "Dimensoes": "LAP: 50cm x 78cm x 48cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 597,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 625,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.144,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_12_CM1237.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ARC",
+    "Codigo": "BM1237",
+    "Dimensoes": "LAP: 45cm x 105cm x 48cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 775,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 813,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.487,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_12_BM1237.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ASA",
+    "Codigo": "C3410",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 641,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 710,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 725,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 952,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 552,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 569,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 594,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 858,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_12_C3410.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PRAZO DE ENTREGA: 60 ASA",
+    "Codigo": "B3410",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 833,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 922,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 941,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.238,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 717,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 739,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 772,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.115,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_12_B3410.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PRAZO DE ENTREGA: 60 ASA II",
+    "Codigo": "B3411",
+    "Dimensoes": "LAP: 41cm x 75cm x 54cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 750,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "",
+        "Assento": "FORMICA",
+        "PrecoVarejo": "R$ 831,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_12_B3411.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ASA III",
+    "Codigo": "B3413",
+    "Dimensoes": "LAP: 38cm x 45cm x 38cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "",
+        "Assento": "FORMICA",
+        "PrecoVarejo": "R$ 608,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 674,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_12_B3413.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BARREIRA",
+    "Codigo": "CB3752",
+    "Dimensoes": "LAP: 62cm x 83cm x 62cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 685,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 721,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "COURO NATURAL",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.295,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 798,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 869,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "COURO NATURAL",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.606,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_13_CB3752.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BELAIR ENCOSTO I",
+    "Codigo": "CM1139",
+    "Dimensoes": "LAP: 80cm x 54cm x 35cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 589,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 593,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "TECIDO",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.186,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 544,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 547,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 963,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_13_CM1139.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BELAIR ENCOSTO I",
+    "Codigo": "BM1298",
+    "Dimensoes": "LAP: 46cm x 100cm x 44cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 766,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 771,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.542,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 708,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 712,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "COURO NATURAL",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.252,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_13_BM1298.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BELAIR ENCOSTO II",
+    "Codigo": "CM1135",
+    "Dimensoes": "LAP: 47cm x 83cm x 50cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "MADEIRA MACIÇA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 656,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TONALIZADA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 659,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TONALIZADA",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 984,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_13_CM1135.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "COCO",
+    "Codigo": "CB3750",
+    "Dimensoes": "LAP: 61cm x 84cm x 50cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 636,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 672,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "COURO NATURAL",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.065,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 875,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 939,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "COURO NATURAL",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 1.676,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_13_CB3750.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CURVE",
+    "Codigo": "CM1136",
+    "Dimensoes": "LAP: 50cm x 79cm x 60cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 786,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 823,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_13_CM1136.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CURVE",
+    "Codigo": "BM1136",
+    "Dimensoes": "LAP: 45cm x 105cm x 52cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.021,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.070,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_14_BM1136.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "GRACIA",
+    "Codigo": "CB9033",
+    "Dimensoes": "LAP: 56cm x 92cm x 54cm LAMINA ESPECIAL COURO ECOLÓGICO R$ 2.064,00",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 752,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 829,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 883,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 1.396,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.473,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.478,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FORMICA",
+        "PrecoVarejo": "R$ 1.510,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.587,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.594,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 807,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 897,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 929,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 1.452,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.528,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.528,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FORMICA",
+        "PrecoVarejo": "R$ 1.564,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.640,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.640,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_14_CB9033.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "GRACIA",
+    "Codigo": "B9033",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 978,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.077,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.148,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FORMICA",
+        "PrecoVarejo": "R$ 1.815,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.915,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.921,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 1.964,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 2.064,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 2.071,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.050,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 1.165,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.208,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FORMICA",
+        "PrecoVarejo": "R$ 1.887,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.987,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.987,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 2.033,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 2.132,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 2.132,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_14_B9033.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "JOCKEY",
+    "Codigo": "C3725",
+    "Dimensoes": "LAP: 55cm x 76cm x 58cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "AÇO CARBONO",
+        "PrecoVarejo": "R$ 644,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "AÇO INOX",
+        "Assento": "AÇO INOX",
+        "PrecoVarejo": "R$ 1.149,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_15_C3725.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "JOCKEY",
+    "Codigo": "B3725",
+    "Dimensoes": "LAP: 55cm x 101cm x 58cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "AÇO CARBONO",
+        "PrecoVarejo": "R$ 839,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "AÇO INOX",
+        "Assento": "AÇO INOX",
+        "PrecoVarejo": "R$ 1.493,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_15_B3725.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LIZ",
+    "Codigo": "CB3256",
+    "Dimensoes": "LAP: 56cm x 80cm x 61cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 980,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 1.071,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.020,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 2.028,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 2.227,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 2.063,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_15_CB3256.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MADERO",
+    "Codigo": "CM1104",
+    "Dimensoes": "LAP: 46cm x 87cm x 51cm",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 472,00"
+      },
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 489,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_15_CM1104.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MADERO COM BRAÇO",
+    "Codigo": "CMB1114",
+    "Dimensoes": "LAP: 49cm x 91cm x 59cm",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 523,00"
+      },
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 540,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_15_CMB1114.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MADERO",
+    "Codigo": "BM1294",
+    "Dimensoes": "LAP: 44cm x 98cm x 48cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 613,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "ECOLÓGICO",
+        "PrecoVarejo": "R$ 636,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_15_BM1294.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LAP: 38cm x 45cm x 38cm OLSEN",
+    "Codigo": "CM3726",
+    "Dimensoes": "LAP: 48cm x 77cm x 54cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 597,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 597,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 597,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_16_CM3726.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "OLSEN",
+    "Codigo": "BM3726",
+    "Dimensoes": "LAP: 55cm x 109cm x 46cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 694,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 944,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.094,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_16_BM3726.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "OLSEN METAL",
+    "Codigo": "C3727",
+    "Dimensoes": "LAP: 48cm x 77cm x 54cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 493,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 662,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 779,00"
+      },
+      {
+        "Estrutura": "ALUMÍNIO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 801,00"
+      },
+      {
+        "Estrutura": "ALUMÍNIO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 917,00"
+      },
+      {
+        "Estrutura": "ALUMÍNIO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 951,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_16_C3727.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "OLSEN METAL",
+    "Codigo": "B3727",
+    "Dimensoes": "LAP: 55cm x 109cm x 46cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 641,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 861,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.013,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 1.041,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "LAMINA ESPECIAL",
+        "PrecoVarejo": "R$ 1.191,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 1.235,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_16_B3727.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PK1",
+    "Codigo": "C3254",
+    "Dimensoes": "LAP: 54cm x 81cm x 52cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "JUNCO SINTÉTICO",
+        "PrecoVarejo": "R$ 567,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "CORDA NÁUTICA",
+        "PrecoVarejo": "R$ 734,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "JUNCO SINTÉTICO",
+        "PrecoVarejo": "R$ 887,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NÁUTICA",
+        "Assento": "CORDA NÁUTICA",
+        "PrecoVarejo": "R$ 1.101,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_17_C3254.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "POLTRONA BELAIR",
+    "Codigo": "CM1137",
+    "Dimensoes": "LAP: 59cm x 78cm x 46cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.121,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.143,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_17_CM1137.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "POLTRONA BELAIR COM PB",
+    "Codigo": "CMB1137PB",
+    "Dimensoes": "LAP: 59cm x 78cm x 46cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.121,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.143,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_17_CMB1137PB.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BELAIR",
+    "Codigo": "BM1297",
+    "Dimensoes": "LAP: 42cm x 100cm x 41cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.456,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.486,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_17_BM1297.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "RIO COLORS",
+    "Codigo": "CM1238",
+    "Dimensoes": "LAP: 47cm x 80cm x 50cm",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA TONALIZADA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 499,00"
+      },
+      {
+        "Estrutura": "MACIÇA TONALIZADA",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 521,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_17_CM1238.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "RIO COLORS",
+    "Codigo": "BM1238",
+    "Dimensoes": "LAP: 47cm x 105cm x 55cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "LAMINA TAUARI",
+        "PrecoVarejo": "R$ 650,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "FÓRMICA",
+        "Assento": "FÓRMICA",
+        "PrecoVarejo": "R$ 676,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_17_BM1238.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ROQUEBRUNE",
+    "Codigo": "C3358",
+    "Dimensoes": "LAP: 45cm x 77cm x 48cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "JUNCO SINTÉTICO",
+        "PrecoVarejo": "R$ 557,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "JUNCO SINTÉTICO",
+        "PrecoVarejo": "R$ 862,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_18_C3358.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ROQUEBRUNE",
+    "Codigo": "B3358",
+    "Dimensoes": "LAP: 45cm x 108cm x 50cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "JUNCO SINTÉTICO",
+        "PrecoVarejo": "R$ 723,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "JUNCO SINTÉTICO",
+        "PrecoVarejo": "R$ 1.118,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_18_B3358.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TRAMA ESTOFADA COM BRAÇO",
+    "Codigo": "CB3252",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 839,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 855,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 935,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.092,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.104,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 1.198,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.226,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.238,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 1.344,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.589,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.599,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 1.672,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_18_CB3252.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TRAMA ESTOFADA COM BRAÇO",
+    "Codigo": "B3252",
+    "Dimensoes": "LAP: 48cm x 104cm x 47cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.089,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.112,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 1.216,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.420,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.435,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO NAUTICO",
+        "PrecoVarejo": "R$ 1.557,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.594,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.609,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "JUNCO SINTÉTICO",
+        "Assento": "COURO NÁUTICO",
+        "PrecoVarejo": "R$ 1.749,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 2.066,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 2.077,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "CORDA NAUTICA",
+        "Assento": "COURO NAUTICO",
+        "PrecoVarejo": "R$ 2.174,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_18_B3252.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "VELVET",
+    "Codigo": "B3751",
+    "Dimensoes": "LAP: 48cm x 104cm x 47cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 1.584,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 1.661,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "COURO NATURAL",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 2.518,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "COURO ECOLÓGICO",
+        "PrecoVarejo": "R$ 2.011,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "TECIDO",
+        "Assento": "TECIDO",
+        "PrecoVarejo": "R$ 2.082,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "COURO NATURAL",
+        "Assento": "COURO NATURAL",
+        "PrecoVarejo": "R$ 2.833,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_18_B3751.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LIZ",
+    "Codigo": "",
+    "Dimensoes": "LAP: 71cm x 70cm x 76cm",
+    "Variantes": [
+      {
+        "Estrutura": "INOX CORDA",
+        "Encosto": "NÁUTICA COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2.582,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_20_f20a9.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "QUARK",
+    "Codigo": "CB9612",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "CARBONO COURO",
+        "Encosto": "ECOLÓGICO COURO",
+        "Assento": "ECOLÓGICO R$",
+        "PrecoVarejo": "R$ 835,00"
+      },
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "TAUARI LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.517,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.564,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.708,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO NATURAL",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3.083,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_20_CB9612.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "EASY CHAIR Designer: Ib Kofod-Larsen",
+    "Codigo": "CB9191",
+    "Dimensoes": "LAP: 62cm x 75cm x 66cm",
+    "Variantes": [
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "TAUARI LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.517,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.564,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.708,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO NATURAL",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3.083,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_20_CB9191.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLOW",
+    "Codigo": "CB9130",
+    "Dimensoes": "LAP: 83cm x 75cm x 80cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2.430,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2.704,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 5.582,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_20_CB9130.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FRATTINI Designer: Gianfranco Frattini",
+    "Codigo": "CB9615",
+    "Dimensoes": "LAP: 91cm x 76cm x 88cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO",
+        "Assento": "ECOLÓGICO R$",
+        "PrecoVarejo": "R$ 3.529,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3.773,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO",
+        "Assento": "NATURAL R$",
+        "PrecoVarejo": "R$ 6.618,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_20_CB9615.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LCM Designer: Charles e Ray Eames",
+    "Codigo": "C3128",
+    "Dimensoes": "LAP: 55cm x 65cm x 62cm",
+    "Variantes": [
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "TAUARI LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 973,00"
+      },
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "ESPECIAL LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.250,00"
+      },
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "TAUARI LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.219,00"
+      },
+      {
+        "Estrutura": "LAMINA",
+        "Encosto": "ESPECIAL LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.574,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_20_C3128.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LCW Designer: Charles e Ray Eames",
+    "Codigo": "C3131",
+    "Dimensoes": "LAP: 55cm x 70cm x 56cm",
+    "Variantes": [
+      {
+        "Estrutura": "TAUARI LAMINA",
+        "Encosto": "TAUARI LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.068,00"
+      },
+      {
+        "Estrutura": "ESPECIAL LAMINA",
+        "Encosto": "ESPECIAL LAMINA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.200,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_21_C3131.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "SEAL Designer: Ib Kofod-Larsen",
+    "Codigo": "CB9616",
+    "Dimensoes": "LAP: 80cm x 75cm x 85cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO",
+        "Assento": "ECOLÓGICO R$",
+        "PrecoVarejo": "R$ 5.340,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 5.550,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO",
+        "Assento": "NATURAL R$",
+        "PrecoVarejo": "R$ 8.435,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_21_CB9616.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "SHELL Designer: Hans J. Wegner",
+    "Codigo": "C9044",
+    "Dimensoes": "LAP: 91cm x 75cm x 78cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS",
+    "Variantes": [
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2.504,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2.817,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3.710,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2.817,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3.129,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 4.024,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_21_C9044.jpg",
+    "PrazoEntrega": "LAP: 91cm x 75cm x 78cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "WOMB Designer: Eero Saarinen",
+    "Codigo": "CB9110",
+    "Dimensoes": "LAP: 101cm x 90cm x 86cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO",
+        "Encosto": "ECOLÓGICO COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3.179,00"
+      },
+      {
+        "Estrutura": "LAMINA TAUARI TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3.499,00"
+      },
+      {
+        "Estrutura": "COURO",
+        "Encosto": "NATURAL COURO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 6.656,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_21_CB9110.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LIZ",
+    "Codigo": "",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO INOX CORDA NÁUTICA",
+        "Encosto": "COURO NÁUTICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 8 .444,00"
+      },
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 7 .197,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 8 .636,00"
+      },
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2 .731,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 4 .161,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_23_06ea3.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MAHARA",
+    "Codigo": "",
+    "Dimensoes": "LAP: 90cm x 74cm x 75cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 7 .197,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 8 .636,00"
+      },
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2 .731,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 4 .161,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_23_d84d9.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "QUADRA 1L",
+    "Codigo": "S7201",
+    "Dimensoes": "LAP: 90cm x 74cm x 75cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2 .731,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 4 .161,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_23_S7201.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "QUADRA 2L",
+    "Codigo": "S7202",
+    "Dimensoes": "LAP: 150cm x 73cm x 74cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 4 .042,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 5 .688,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_23_S7202.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "QUADRA 3L",
+    "Codigo": "S7203",
+    "Dimensoes": "LAP: 210cm x 73cm x 74cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 5 .424,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 7 .951,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_23_S7203.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LC3 1L Designer: Le Corbusier",
+    "Codigo": "S7029",
+    "Dimensoes": "LAP: 76cm x 70cm x 65cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2 .831,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3 .680,00"
+      },
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 4 .813,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 6 .256,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_23_S7029.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LC3 2L Designer: Le Corbusier",
+    "Codigo": "S7032",
+    "Dimensoes": "LAP: 131cm x 70cm x 65cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 5 .662,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 7 .360,00"
+      },
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 9 .624,00"
+      },
+      {
+        "Estrutura": "TECIDO",
+        "Encosto": "TECIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 12.512,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_24_S7032.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "LC3 3L Designer: Le Corbusier",
+    "Codigo": "S7034",
+    "Dimensoes": "LAP: 186cm x 70cm x 65cm",
+    "Variantes": [
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 8 .492,00"
+      },
+      {
+        "Estrutura": "COURO NATURAL",
+        "Encosto": "COURO NATURAL",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 11.040,00"
+      },
+      {
+        "Estrutura": "COURO ECOLÓGICO",
+        "Encosto": "COURO ECOLÓGICO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 14.437,00"
+      },
+      {
+        "Estrutura": "COURO NATURAL",
+        "Encosto": "COURO NATURAL",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 18.767,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_24_S7034.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ZOE",
+    "Codigo": "BCO5077",
+    "Dimensoes": "LAP: Ø40cm x 46cm",
+    "Variantes": [
+      {
+        "Estrutura": "INOX COM CORDA NÁUTICA",
+        "Encosto": "MACIÇA TONALIZADA",
+        "Assento": "Ø40cm x 46cm R$",
+        "PrecoVarejo": "R$ 1 .680,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_26_BCO5077.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "RIPADO",
+    "Codigo": "BCO9443",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 1 .600,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 1 .965,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "300cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 2 .394,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .730,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 4 .635,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TONALIZADA",
+        "Assento": "300cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 5 .800,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "RIPADO COM ENCOSTO",
+    "Codigo": "BCO9418 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 75cm x 45cm R$",
+        "PrecoVarejo": "R$ 3 .795,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 75cm x 45cm R$",
+        "PrecoVarejo": "R$ 5 .139,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CURVES",
+    "Codigo": "BCO9351 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 2 .262,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 3 .665,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "300cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 4 .438,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 4 .684,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 6 .220,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TONALIZADA",
+        "Assento": "300cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 7 .308,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TORA",
+    "Codigo": "BCO9408 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MDF",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 2 .488,00"
+      },
+      {
+        "Estrutura": "MDF",
+        "Encosto": "TAUARI",
+        "Assento": "240cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 3 .388,00"
+      },
+      {
+        "Estrutura": "MDF",
+        "Encosto": "TAUARI",
+        "Assento": "300cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 4 .004,00"
+      },
+      {
+        "Estrutura": "MDF",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 1 .575,00"
+      },
+      {
+        "Estrutura": "MDF",
+        "Encosto": "TAUARI",
+        "Assento": "240cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 2 .035,00"
+      },
+      {
+        "Estrutura": "MDF",
+        "Encosto": "TAUARI",
+        "Assento": "300cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 2 .481,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "OUTDOOR I",
+    "Codigo": "BCO9357 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 4 .480,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 4 .890,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "300cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 5 .782,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 6 .247,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 7 .392,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TONALIZADA",
+        "Assento": "300cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 8 .536,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "OUTDOOR II",
+    "Codigo": "BCO9360 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 1 .553,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TAUARI",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 1 .832,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 1 .728,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 2 .095,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 1 .948,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 2 .375,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 2 .760,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TAUARI",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .218,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 2 .960,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MACIÇA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .520,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .212,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MACIÇA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .840,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "RETO",
+    "Codigo": "BCO9447 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 2 .920,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "TAUARI",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .620,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "TAUARI",
+        "Assento": "300cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 4 .321,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "TAUARI",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .065,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "TAUARI",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 3 .796,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "TAUARI",
+        "Assento": "300cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 4 .536,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 5 .058,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "MACIÇA",
+        "Assento": "240cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 6 .223,00"
+      },
+      {
+        "Estrutura": "MACIÇA",
+        "Encosto": "MACIÇA",
+        "Assento": "300cm x 45cm x 50cm R$",
+        "PrecoVarejo": "R$ 7 .423,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PLATAFORMA Designer: George Nelson",
+    "Codigo": "BCO9260 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "120cm x 45cm x 48cm R$",
+        "PrecoVarejo": "R$ 1 .248,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "160cm x 45cm x 48cm R$",
+        "PrecoVarejo": "R$ 1 .496,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PLATAFORMA EXTERNO Designer: George Nelson",
+    "Codigo": "BCO9463 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MADEIRA MACIÇA",
+        "Assento": "120cm x 45cm x 48cm R$",
+        "PrecoVarejo": "R$ 2 .520,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "RIPADA TONALIZADA",
+        "Assento": "160cm x 45cm x 48cm R$",
+        "PrecoVarejo": "R$ 3 .250,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BERTOIA II Designer: Harry Bertoia",
+    "Codigo": "BCO9466 ESTRUTURA",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 1 .256,00"
+      },
+      {
+        "Estrutura": "CARBONO",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 1 .709,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "MACIÇA",
+        "Assento": "180cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 2 .206,00"
+      },
+      {
+        "Estrutura": "INOX",
+        "Encosto": "TONALIZADA",
+        "Assento": "240cm x 45cm x 60cm R$",
+        "PrecoVarejo": "R$ 3 .009,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "KYOTO",
+    "Codigo": "BCO9470",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA TONALIZADA",
+        "Encosto": "ECOLÓGIO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1 .821,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA TONALIZADA",
+        "Encosto": "ECOLÓGIO",
+        "Assento": "200cm x 45cm x 44cm R$",
+        "PrecoVarejo": "R$ 1 .884,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA TONALIZADA",
+        "Encosto": "NATURAL",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2 .703,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PUZZLE",
+    "Codigo": "BCO9472",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA TONALIZADA",
+        "Encosto": "COURO ECOLÓGIO",
+        "Assento": "160cm x 39cm x 63cm R$",
+        "PrecoVarejo": "R$ 2 .989,00"
+      },
+      {
+        "Estrutura": "MADEIRA MACIÇA TONALIZADA",
+        "Encosto": "COURO ECOLÓGIO",
+        "Assento": "180cm x 39cm x 63cm R$",
+        "PrecoVarejo": "R$ 3 .589,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "WISH",
+    "Codigo": "BCO9025",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MACIÇA TONALIZADA",
+        "Encosto": "DE CELULOSE",
+        "Assento": "128cm x 67cm x 48cm R$",
+        "PrecoVarejo": "R$ 3 .055,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "DOBRÁVEL",
+    "Codigo": "MMD1347",
+    "Dimensoes": "LAP: 70cm x 75cm x 70cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.004,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_30_MMD1347.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MESA CB",
+    "Codigo": "MM1336",
+    "Dimensoes": "LAP: 80cm x 75cm x 60cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 9 20,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_30_MM1336.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MESA CB",
+    "Codigo": "MM1335",
+    "Dimensoes": "LAP: 80cm x 75cm x 80cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1.015,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_30_MM1335.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TULIP REDONDA 124 Designer: Eero Saarinen",
+    "Codigo": "M7011",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 4.922,00"
+      },
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 5.780,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_30_M7011.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TULIP REDONDA 137 Designer: Eero Saarinen",
+    "Codigo": "M7012",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 5.027,00"
+      },
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 5.965,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_30_M7012.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TULIP OVAL 198 Designer: Eero Saarinen",
+    "Codigo": "M7013",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 6.035,00"
+      },
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 6.752,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_30_M7013.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TULIP OVAL 244 Designer: Eero Saarinen",
+    "Codigo": "M7014",
+    "Dimensoes": "LAP: 244cm x 75cm x 137cm",
+    "Variantes": [
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 6.298,00"
+      },
+      {
+        "Estrutura": "ALUMÍNIO FUNDIDO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 7.192,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_30_M7014.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLORENCE KNOLL Designer: Florence Knoll",
+    "Codigo": "M8001",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 4.779,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 5.555,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 5.336,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 5.826,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_31_M8001.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLORENCE KNOLL Designer: Florence Knoll",
+    "Codigo": "M8002",
+    "Dimensoes": "LAP: 244cm x 75cm x 137cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 5.495,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 6.389,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 6.135,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA ESPECIAL",
+        "Assento": "CHANFRADA R$",
+        "PrecoVarejo": "R$ 6.698,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_31_M8002.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FAMÍLIA RETANGULAR II",
+    "Codigo": "M2110",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 2.489,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FORMICA",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 2.853,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "TS R$",
+        "PrecoVarejo": "R$ 4.127,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 3.841,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FORMICA",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 4.567,00"
+      },
+      {
+        "Estrutura": "OBS: Tampos em fórmica",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "TS R$",
+        "PrecoVarejo": "R$ 5.207,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_31_M2110.jpg",
+    "PrazoEntrega": "LAP: 140cm x 75cm x 120cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FAMÍLIA RETANGULAR III",
+    "Codigo": "M2112",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 4.979,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 5.704,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 8.254,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 7.683,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 9.131,00"
+      },
+      {
+        "Estrutura": "OBS: Tampos em fórmica",
+        "Encosto": "FÓRMICA TS",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 10.413,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_31_M2112.jpg",
+    "PrazoEntrega": "LAP: 260cm x 75cm x 120cm PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "IRON I",
+    "Codigo": "M2146",
+    "Dimensoes": "LAP: 120cm x 75cm x 120cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 3.647,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 3.953,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 4.395,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 4.847,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_31_M2146.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "IRON II",
+    "Codigo": "M2147",
+    "Dimensoes": "LAP: 140cm x 75cm x 140cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 4.376,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 4.744,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 5.274,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 5.815,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_31_M2147.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "GEO",
+    "Codigo": "M2153",
+    "Dimensoes": "LAP: 130cm x 75cm x 130cm",
+    "Variantes": [
+      {
+        "Estrutura": "LAMINA TAUARI",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 3.830,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_32_M2153.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "GEO II",
+    "Codigo": "M2155",
+    "Dimensoes": "LAP: 150cm x 75cm x 150cm",
+    "Variantes": [
+      {
+        "Estrutura": "LAMINA TAUARI",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "RETA R$",
+        "PrecoVarejo": "R$ 4.978,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_32_M2155.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CARPENTER 4 PÉS",
+    "Codigo": "MM1321",
+    "Dimensoes": "LAP: 80cm x 75cm x 80cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 6 07,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "FÓRMICA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 7 18,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_32_MM1321.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CARPENTER 4 PÉS",
+    "Codigo": "MM1324",
+    "Dimensoes": "LAP: 120cm x 75cm x 80cm",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA MACIÇA",
+        "Encosto": "LAMINA TAUARI",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 8 54,00"
+      },
+      {
+        "Estrutura": "TONALIZADA",
+        "Encosto": "FÓRMICA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 9 88,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_32_MM1324.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CARPENTER",
+    "Codigo": "PM1300",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA",
+        "Encosto": "MACIÇA TONALIZADA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 313,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CARPENTER II",
+    "Codigo": "PM1304",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA",
+        "Encosto": "MACIÇA TONALIZADA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 505,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA CARPENTER",
+    "Codigo": "PMA1300",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "MADEIRA",
+        "Encosto": "MACIÇA TONALIZADA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 429,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLAT REDONDA",
+    "Codigo": "P1502",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 599,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA FLAT REDONDA",
+    "Codigo": "PA1502",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 605,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "DUPLA FLAT REDONDA",
+    "Codigo": "PPD1502",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 670,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLAT REDONDA ESPECIAL",
+    "Codigo": "P1602",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 825,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLAT REDONDA II",
+    "Codigo": "P1522",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 917,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA FLAT REDONDA II",
+    "Codigo": "PA1522",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 940,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "DUPLA FLAT REDONDA II",
+    "Codigo": "PPD1522",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1 .012,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLAT QUADRADA",
+    "Codigo": "P1523",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 463,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA FLAT QUADRADA",
+    "Codigo": "PA1523",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 490,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "DUPLA FLAT QUADRADA",
+    "Codigo": "PPD1523",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 870,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLAT QUADRADA II",
+    "Codigo": "P1623",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 728,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA FLAT QUADRADA II",
+    "Codigo": "PA1623",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 787,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "DUPLA FLAT QUADRADA II",
+    "Codigo": "PPD1623",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1 .216,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MOVEL",
+    "Codigo": "P1507",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 311,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA MOVEL",
+    "Codigo": "PA1507",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 337,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "MOVEL II",
+    "Codigo": "P1508",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 620,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA MOVEL II",
+    "Codigo": "PA1508",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 671,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CRUZ",
+    "Codigo": "P1528",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 382,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 766,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA CRUZ",
+    "Codigo": "PA1528",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 403,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 797,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CRUZ DUPLA",
+    "Codigo": "PPD1528",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 452,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 892,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CRUZ II",
+    "Codigo": "P1538",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 567,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1 .104,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FIXA",
+    "Codigo": "P1513",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 356,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 533,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_37_P1513.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "ALTA FIXA",
+    "Codigo": "PA1513",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 381,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 571,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_37_PA1513.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "DUPLA FIXA",
+    "Codigo": "PPD1513",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 486,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 728,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_37_PPD1513.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "FLORENCE KNOLL Designer: Florence Knoll",
+    "Codigo": "P8001",
+    "Dimensoes": "LAP: 198cm x 75cm x 122cm",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO CARBONO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2 .034,00"
+      },
+      {
+        "Estrutura": "",
+        "Encosto": "AÇO INOX",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 2 .591,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_37_P8001.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TULIP Designer: Eero Saarinen",
+    "Codigo": "P7011",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "ALUMÍNIO FUNDIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 3 .837,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "TULIP Designer: Eero Saarinen",
+    "Codigo": "P7013",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "ALUMÍNIO FUNDIDO",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 4 .309,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BASE CONE MADEIRA MACIÇA",
+    "Codigo": "M2177",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "* PARA TAMPOS A PARTIR DE 120CM",
+        "Encosto": "MACIÇA TONALIZADA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1 .743,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "BASE MESA DÁLIA",
+    "Codigo": "M2180",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "",
+        "Encosto": "MACIÇA TONALIZADA",
+        "Assento": "R$",
+        "PrecoVarejo": "R$ 1 .584,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PAOLO ENCAIXE",
+    "Codigo": "M5071",
+    "Dimensoes": "LAP: 50cm x 61cm x 50cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 817,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 976,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 830,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 1.358,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 1.568,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 1.371,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_44_M5071.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "CRUZ",
+    "Codigo": "M5060",
+    "Dimensoes": "LAP: 180cm x 39cm x 60cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 436,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 517,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 443,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 712,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 822,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 719,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_44_M5060.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "SURF TABLE Designer: Charles e Ray Eames",
+    "Codigo": "M5150",
+    "Dimensoes": "LAP: 180cm x 39cm x 60cm",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 1.578,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 1.589,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 1.500,00"
+      }
+    ],
+    "ImagemPath": "c:\\Users\\vinic\\OneDrive\\Documentos\\Github\\MarciaExtrator\\imagens_artesian\\artesian_img_44_M5150.jpg",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "PAIR",
+    "Codigo": "M5065",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 725,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "ESPECIAL",
+        "PrecoVarejo": "R$ 1.033,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 709,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "FÓRMICA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 912,00"
+      },
+      {
+        "Estrutura": "AÇO INOX",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 898,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "JOIN",
+    "Codigo": "M5066",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 1.539,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 1.690,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "JOIN II",
+    "Codigo": "M5067",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 1.305,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 1.321,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  },
+  {
+    "Nome": "JOIN III",
+    "Codigo": "M5068",
+    "Dimensoes": "",
+    "Variantes": [
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "LAMINA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 754,00"
+      },
+      {
+        "Estrutura": "AÇO CARBONO",
+        "Encosto": "FÓRMICA",
+        "Assento": "TAUARI",
+        "PrecoVarejo": "R$ 822,00"
+      }
+    ],
+    "ImagemPath": "",
+    "PrazoEntrega": "PRAZO DE ENTREGA: 60 A 75 DIAS CORRIDOS"
+  }
+]
