@@ -3,30 +3,37 @@ using System.Text.Json;
 using System.Text.Unicode;
 using MarciaExtrator.Extrators;
 
-string pdfPath = @"c:\Users\vinic\OneDrive\Documentos\Github\MarciaExtrator\pdfs\TABELA DE PREÇOS ARTESIAN - VAREJO - MARÇO 2023.pdf";
-string jsonDirPath = @"c:\Users\vinic\OneDrive\Documentos\Github\MarciaExtrator\jsons";
-string imagensDirPath = @"c:\Users\vinic\OneDrive\Documentos\Github\MarciaExtrator\imagens_artesian";
+string excelPath = @"c:\Users\vinic\OneDrive\Documentos\Github\MarciaExtrator\pdfs\TABELA OFICIAL PREMIUM JHOVINI 2025 (1).xlsx";
 
-Console.WriteLine("Iniciando análise do PDF Artesian...");
-var extractor = new ArtesianPdfExtractor();
-var produtos = extractor.ExtrairProdutos(pdfPath, imagensDirPath);
+Console.WriteLine("Lendo planilhas do Jhovini...");
 
-Console.WriteLine($"Extração concluída. Encontrados {produtos.Count} produtos.");
-
-if (!Directory.Exists(jsonDirPath))
+try
 {
-    Directory.CreateDirectory(jsonDirPath);
+    var extractor = new JhoviniExcelExtractor();
+    var produtos = extractor.ExtrairProdutos(excelPath, "imagens_jhovini");
+
+    // Convert to JSON
+    string jsonDirPath = @"c:\Users\vinic\OneDrive\Documentos\Github\MarciaExtrator\jsons";
+    if (!Directory.Exists(jsonDirPath)) Directory.CreateDirectory(jsonDirPath);
+    string jsonFilePath = Path.Combine(jsonDirPath, "jhovini_produtos.json");
+
+    var options = new System.Text.Json.JsonSerializerOptions
+    {
+        WriteIndented = true,
+        Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping
+    };
+
+    string jsonString = System.Text.Json.JsonSerializer.Serialize(produtos, options);
+    File.WriteAllText(jsonFilePath, jsonString);
+
+    Console.WriteLine($"Jhovini Extracted {produtos.Count} products.");
 }
-
-string jsonFilePath = Path.Combine(jsonDirPath, "artesian_produtos.json");
-
-var options = new JsonSerializerOptions
+catch (Exception ex)
 {
-    WriteIndented = true,
-    Encoder = JavaScriptEncoder.Create(UnicodeRanges.All) // Preserve accents
-};
-
-string jsonString = JsonSerializer.Serialize(produtos, options);
-File.WriteAllText(jsonFilePath, jsonString);
-
-Console.WriteLine($"JSON salvo com sucesso em: {jsonFilePath}");
+    Console.WriteLine($"\n\nERROR!!!!!\n{ex.Message}\n{ex.StackTrace}");
+    if (ex.InnerException != null)
+    {
+        Console.WriteLine($"INNER EXCEPTION: {ex.InnerException.Message}");
+    }
+    Console.WriteLine("\n\n");
+}

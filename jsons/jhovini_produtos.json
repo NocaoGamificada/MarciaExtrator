@@ -1,0 +1,6352 @@
+[
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR AMPLAS",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_5.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 613425 - AÇO CARBONO PINTADO",
+        "Medidas": "120x40x76 cm",
+        "Precos": {
+          "Somente Base p/vidro ou Mármore": "2.482",
+          "Base com vidro 10mm incolor": "2.857"
+        }
+      },
+      {
+        "Descricao": "REF 613465 - AÇO CARBONO PINTADO",
+        "Medidas": "150 x45x76 cm",
+        "Precos": {
+          "Somente Base p/vidro ou Mármore": "2.648",
+          "Base com vidro 10mm incolor": "3.172"
+        }
+      },
+      {
+        "Descricao": "REF 613468 - AÇO CARBONO PINTADO",
+        "Medidas": "200x45x76 cm",
+        "Precos": {
+          "Somente Base p/vidro ou Mármore": "2.761",
+          "Base com vidro 10mm incolor": "3.464"
+        }
+      },
+      {
+        "Descricao": "REF 613471 - AÇO CARBONO PINTADO",
+        "Medidas": "240x50x76 cm",
+        "Precos": {
+          "Somente Base p/vidro ou Mármore": "3.057",
+          "Base com vidro 10mm incolor": "3.994"
+        }
+      },
+      {
+        "Descricao": "REF 6134251 - PÉS LAMINADOS EXTERNO E PINTADO INTERNO. REQUADRO PINTADO",
+        "Medidas": "120x40x76 cm",
+        "Precos": {
+          "Somente  Base para Mármore  lâmina tipo 1 , Nogueira e White Champagne": "3.249"
+        }
+      },
+      {
+        "Descricao": "REF 6134651 - PÉS LAMINADOS EXTERNO E PINTADO INTERNO. REQUADRO PINTADO",
+        "Medidas": "150x45x76 cm",
+        "Precos": {
+          "Somente  Base para Mármore  lâmina tipo 1 , Nogueira e White Champagne": "3.414"
+        }
+      },
+      {
+        "Descricao": "REF 6134681 - PÉS LAMINADOS EXTERNO E PINTADO INTERNO. REQUADRO PINTADO",
+        "Medidas": "200x45x76 cm",
+        "Precos": {
+          "Somente  Base para Mármore  lâmina tipo 1 , Nogueira e White Champagne": "3.527"
+        }
+      },
+      {
+        "Descricao": "REF 6134711 - PÉS LAMINADOS EXTERNO E PINTADO INTERNO. REQUADRO PINTADO",
+        "Medidas": "240x50x76 cm",
+        "Precos": {
+          "Somente  Base para Mármore  lâmina tipo 1 , Nogueira e White Champagne": "3.825"
+        }
+      },
+      {
+        "Descricao": "REF 70611 - APARADOR KAR",
+        "Medidas": "",
+        "Precos": {}
+      }
+    ]
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR KAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_24.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR ESTRUTURA EM AÇO CARBONO PINTADO E TAMPO EM VIDRO ENCAIXADO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_46.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR LYNX",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_57.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR MIRAGE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_66.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR NECTAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_80.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR PERFIL",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 600304 - BASE EXTERNA MADEIRA INTERNA CHAPA DE AÇO CARB PINTADO",
+        "Medidas": "160X50X80",
+        "Precos": {
+          "Somente Base Pintada p/ marmore": "3.872",
+          "Tampo em Vidro Pintado": "4.579",
+          "Tampo Lamina Tipo 1 ou Laca": "4.258"
+        }
+      },
+      {
+        "Descricao": "REF 600305 - BASE EXTERNA MADEIRA INTERNA CHAPA DE AÇO CARB PINTADO",
+        "Medidas": "180X50X80",
+        "Precos": {
+          "Somente Base Pintada p/ marmore": "4.085",
+          "Tampo em Vidro Pintado": "4.465",
+          "Tampo Lamina Tipo 1 ou Laca": "4.465"
+        }
+      },
+      {
+        "Descricao": "REF 600306 - BASE EXTERNA MADEIRA INTERNA CHAPA DE AÇO CARB PINTADO",
+        "Medidas": "200X50X80",
+        "Precos": {
+          "Somente Base Pintada p/ marmore": "4.272",
+          "Tampo em Vidro Pintado": "4.638",
+          "Tampo Lamina Tipo 1 ou Laca": "4.638"
+        }
+      },
+      {
+        "Descricao": "REF 600307 - BASE EXTERNA MADEIRA INTERNA CHAPA DE AÇO CARB PINTADO",
+        "Medidas": "220X50X80",
+        "Precos": {
+          "Somente Base Pintada p/ marmore": "4.458",
+          "Tampo em Vidro Pintado": "4.824",
+          "Tampo Lamina Tipo 1 ou Laca": "4.824"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR STONE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_119.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Aparadores",
+    "Nome": "APARADOR VIAGGIO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Aparadores_140.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCOS",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCO ASA",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 210246 BASE LÂMINAS TIPO 1                                                                     183X46X46",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.203",
+          "100 a 400": "4.279",
+          "500 a 700": "4.432",
+          "800 a 900": "4.737",
+          "Couro 1": "4.915",
+          "Couro 2": "5.327"
+        }
+      },
+      {
+        "Descricao": "REF 210247 BASE NOGUEIRA  OU WHITE CHAMPAGNE      183X46X46",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.343",
+          "100 a 400": "4.419",
+          "500 a 700": "4.572",
+          "800 a 900": "4.876",
+          "Couro 1": "5.067",
+          "Couro 2": "5.442"
+        }
+      },
+      {
+        "Descricao": "REF 210248 BASE LACA                                                                                                  183X46X46",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.523",
+          "100 a 400": "4.599",
+          "500 a 700": "4.752",
+          "800 a 900": "5.057",
+          "Couro 1": "5.229",
+          "Couro 2": "5.705"
+        }
+      },
+      {
+        "Descricao": "REF 210249 BASE LÂMINAS TIPO 1                                                                       163X46X46",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.993",
+          "100 a 400": "4.066",
+          "500 a 700": "4.210",
+          "800 a 900": "4.500",
+          "Couro 1": "4.670",
+          "Couro 2": "5.060"
+        }
+      },
+      {
+        "Descricao": "REF 210250 BASE NOGUEIRA  OU WHITE CHAMPAGNE                            163X46X46",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.126",
+          "100 a 400": "4.199",
+          "500 a 700": "4.343",
+          "800 a 900": "4.633",
+          "Couro 1": "4.814",
+          "Couro 2": "5.169"
+        }
+      },
+      {
+        "Descricao": "REF 210251 BASE LACA                                                                                           163X46X46",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.298",
+          "100 a 400": "4.369",
+          "500 a 700": "4.514",
+          "800 a 900": "4.805",
+          "Couro 1": "4.969",
+          "Couro 2": "5.421"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "Studio Mapa.A",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCO  BONJOUR",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCO COLET",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bancos_55.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210005 120x45x41",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "2.203",
+          "100 a 400": "2.333",
+          "500 a 700": "2.450",
+          "800 a 900": "2.562",
+          "Couro 1": "2.790",
+          "Couro 2": "3.312"
+        }
+      },
+      {
+        "Descricao": "REF 210006 160x45x41",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "2.362",
+          "100 a 400": "2.493",
+          "500 a 700": "2.609",
+          "800 a 900": "2.721",
+          "Couro 1": "2.948",
+          "Couro 2": "3.472"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCO ELEGANCE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bancos_68.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 86681  180X60X46",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.529",
+          "100 a 400": "3.725",
+          "500 a 700": "3.919",
+          "800 a 900": "4.150",
+          "Couro 1": "4.533",
+          "Couro 2": "5.017"
+        }
+      },
+      {
+        "Descricao": "REF 86682 200X60X46",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.725",
+          "100 a 400": "3.955",
+          "500 a 700": "4.209",
+          "800 a 900": "4.473",
+          "Couro 1": "4.701",
+          "Couro 2": "5.189"
+        }
+      },
+      {
+        "Descricao": "REF 86683  220X60X46",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.909",
+          "100 a 400": "4.209",
+          "500 a 700": "4.455",
+          "800 a 900": "4.720",
+          "Couro 1": "5.056",
+          "Couro 2": "5.504"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BBANCO ENLEVO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bancos_83.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210252  LÂMINAS TIPO 1                                                                                  120X50X46",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.053",
+          "100 a 400": "3.113",
+          "500 a 700": "3.164",
+          "800 a 900": "3.265",
+          "Couro 1": "3.456",
+          "Couro 2": "3.697"
+        }
+      },
+      {
+        "Descricao": "REF 210253 NOGUEIRA  OU WHITE CHAMPAGNE                                       120X50X46",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.180",
+          "100 a 400": "3.231",
+          "500 a 700": "3.421",
+          "800 a 900": "3.523",
+          "Couro 1": "3.583",
+          "Couro 2": "3.949"
+        }
+      },
+      {
+        "Descricao": "REF 210254  LACA                                                                                                   120X50X46",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.116",
+          "100 a 400": "3.164",
+          "500 a 700": "3.227",
+          "800 a 900": "3.329",
+          "Couro 1": "3.555",
+          "Couro 2": "3.794"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "Isabela Fernandes",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCO GOLF",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bancos_98.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 50235 PÉS PINTADOS ACO CARBONO                                                               200X50X45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.484",
+          "100 a 400": "3.736",
+          "500 a 700": "3.906",
+          "800 a 900": "4.057",
+          "Couro 1": "4.843",
+          "Couro 2": "5.787"
+        }
+      },
+      {
+        "Descricao": "REF 50237 PÉS INOX TONALIZADO                                                                                          200X50X45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "4.326",
+          "100 a 400": "4.582",
+          "500 a 700": "4.752",
+          "800 a 900": "4.901",
+          "Couro 1": "5.685",
+          "Couro 2": "6.631"
+        }
+      },
+      {
+        "Descricao": "REF 50238 PES INOX POLIDO                                                                                          200X50X45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.883",
+          "100 a 400": "4.137",
+          "500 a 700": "4.304",
+          "800 a 900": "4.455",
+          "Couro 1": "5.242",
+          "Couro 2": "6.188"
+        }
+      },
+      {
+        "Descricao": "REF 50239 PES ACO CARBONO PINTADOS                                                             160X50X45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "3.167",
+          "100 a 400": "3.421",
+          "500 a 700": "3.589",
+          "800 a 900": "3.736",
+          "Couro 1": "4.522",
+          "Couro 2": "5.471"
+        }
+      },
+      {
+        "Descricao": "REF 50241 PES INOX TONALIZADOS                                                                           160X50X45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "4.012",
+          "100 a 400": "4.267",
+          "500 a 700": "4.433",
+          "800 a 900": "4.582",
+          "Couro 1": "5.368",
+          "Couro 2": "6.316"
+        }
+      },
+      {
+        "Descricao": "REF 50242 PES INOX POLIDO                                                                                      160X50X45",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.567",
+          "100 a 400": "3.820",
+          "500 a 700": "3.990",
+          "800 a 900": "4.137",
+          "Couro 1": "4.923",
+          "Couro 2": "5.870"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCO TELE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bancos_124.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 600313 200x70x45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "4.254",
+          "100 a 400": "4.470",
+          "500 a 700": "4.773",
+          "800 a 900": "4.979",
+          "Couro 1": "5.779",
+          "Couro 2": "6.152"
+        }
+      },
+      {
+        "Descricao": "REF 600314 220x70x45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "4.458",
+          "100 a 400": "4.739",
+          "500 a 700": "5.002",
+          "800 a 900": "5.220",
+          "Couro 1": "5.951",
+          "Couro 2": "6.510"
+        }
+      },
+      {
+        "Descricao": "REF 600315 240x70x45",
+        "Medidas": "",
+        "Precos": {
+          "01 a 099": "4.792",
+          "100 a 400": "5.015",
+          "500 a 700": "5.313",
+          "800 a 900": "5.556",
+          "Couro 1": "6.324",
+          "Couro 2": "6.921"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bancos",
+    "Nome": "BANCO BONJOUR",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 230001 - Base Aço carbono Pintado - Somente Tecido",
+        "Medidas": "163x52x46",
+        "Precos": {
+          "001 a 099": "2.859",
+          "100 a 400": "2.903",
+          "500 a 700": "3.072",
+          "800 a 900": "3.276"
+        }
+      },
+      {
+        "Descricao": "REF 230002 - Base Inox Polido - Somente Tecido",
+        "Medidas": "163x52x46",
+        "Precos": {
+          "001 a 099": "3.113",
+          "100 a 400": "3.233",
+          "500 a 700": "3.413",
+          "800 a 900": "3.769"
+        }
+      },
+      {
+        "Descricao": "REF 230003 - Base Inox Tonalizado - Somente Tecido",
+        "Medidas": "163x52x46",
+        "Precos": {
+          "001 a 099": "3.214",
+          "100 a 400": "3.334",
+          "500 a 700": "3.515",
+          "800 a 900": "3.871"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Banqueta",
+    "Nome": "BANQUETA BAR DIZ",
+    "Descricao": "ALTA           A: 100         L: 50         P:50       AA:71 MÉDIA         A:90            L:50             P: 50            AA: 61 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Banqueta_6.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 21007 Base Madeira Tingida - ALTA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.858",
+          "100 a 400": "1.954",
+          "500 a 700": "2.038",
+          "800 a 900": "2.157",
+          "Couro 1": "2.430",
+          "Couro 2": "2.767"
+        }
+      },
+      {
+        "Descricao": "REF 21008 Base Madeira Tingida - MÉDIA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.750",
+          "100 a 400": "1.847",
+          "500 a 700": "1.931",
+          "800 a 900": "2.045",
+          "Couro 1": "2.322",
+          "Couro 2": "2.658"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Banqueta",
+    "Nome": "BANQUETA BAR HARP",
+    "Descricao": "Medidas :           A:105,5 cm             L:56 cm               P:57 cm            AA: 73 cm       AP: 31 cm Medidas:        A: 92,5 cm             L: 56 cm            P:57 cm         AA: 60 cm         AP: 31 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Banqueta_22.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 613827 Pés Madeira Tingida ou Laca COM Ponteiras tonalizadas com apoio pés tonalizados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.967",
+          "100 a 400": "2.061",
+          "500 a 700": "2.165",
+          "800 a 900": "2.273",
+          "Couro 1": "2.564",
+          "Couro 2": "2.874"
+        }
+      },
+      {
+        "Descricao": "REF 613833 Pés Madeira Tingida ou Laca SEM Ponteiras com apoio pés Tonalizados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.680",
+          "100 a 400": "1.774",
+          "500 a 700": "1.872",
+          "800 a 900": "1.987",
+          "Couro 1": "2.279",
+          "Couro 2": "2.608"
+        }
+      },
+      {
+        "Descricao": "REF 613839 Pés Madeira Tingida ou Laca SEM Ponteiras com apoio pés Pintados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.352",
+          "100 a 400": "1.444",
+          "500 a 700": "1.547",
+          "800 a 900": "1.659",
+          "Couro 1": "1.949",
+          "Couro 2": "2.279"
+        }
+      },
+      {
+        "Descricao": "REF 210096 Pés Madeira Tingida ou Laca COM Ponteiras Tonalizadas com apoio pés Tonalizados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.948",
+          "100 a 400": "2.039",
+          "500 a 700": "2.143",
+          "800 a 900": "2.251",
+          "Couro 1": "2.539",
+          "Couro 2": "2.845"
+        }
+      },
+      {
+        "Descricao": "REF 210097 Pés Madeira Tingida ou Laca SEM Ponteiras com apoio pés Tonalizados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.662",
+          "100 a 400": "1.757",
+          "500 a 700": "1.852",
+          "800 a 900": "1.966",
+          "Couro 1": "2.256",
+          "Couro 2": "2.582"
+        }
+      },
+      {
+        "Descricao": "REF 210098 Pés Madeira Tingida ou Laca SEM Ponteiras com apoio pés Pintados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.338",
+          "100 a 400": "1.430",
+          "500 a 700": "1.531",
+          "800 a 900": "1.642",
+          "Couro 1": "1.931",
+          "Couro 2": "2.256"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Banqueta",
+    "Nome": "BANQUETA BAR LUNA",
+    "Descricao": "Medidas:       A: 102 cm        L: 51 cm         P: 55 cm           AA: 75 cm            AP: 33 cm Medidas:      A: 88 cm           P: 55 cm           AA: 60 cm         AP: 18 cm ",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 210261 Base Aço Carbono encosto Estofado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.040",
+          "100 a 400": "1.065",
+          "500 a 700": "1.129",
+          "800 a 900": "1.264",
+          "Couro 1": "1.586",
+          "Couro 2": "1.863"
+        }
+      },
+      {
+        "Descricao": "REF 210262 Base Aço Carbono encosto palha Buriti",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.205",
+          "100 a 400": "1.230",
+          "500 a 700": "1.291",
+          "800 a 900": "1.427",
+          "Couro 1": "1.662",
+          "Couro 2": "1.850"
+        }
+      },
+      {
+        "Descricao": "REF 210263 Base Aço Carbono encosto palha Sextavada",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.393",
+          "100 a 400": "1.431",
+          "500 a 700": "1.484",
+          "800 a 900": "1.624",
+          "Couro 1": "1.852",
+          "Couro 2": "2.028"
+        }
+      },
+      {
+        "Descricao": "REF 210264 Base Aço Carbono encosto Estofado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.026",
+          "100 a 400": "1.053",
+          "500 a 700": "1.115",
+          "800 a 900": "1.251",
+          "Couro 1": "1.573",
+          "Couro 2": "1.850"
+        }
+      },
+      {
+        "Descricao": "REF 210265 Base Aço Carbono encosto palha Buriti",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.192",
+          "100 a 400": "1.218",
+          "500 a 700": "1.278",
+          "800 a 900": "1.414",
+          "Couro 1": "1.649",
+          "Couro 2": "1.838"
+        }
+      },
+      {
+        "Descricao": "REF 210266 Base Aço Carbono encosto palha Sextavada",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.381",
+          "100 a 400": "1.418",
+          "500 a 700": "1.472",
+          "800 a 900": "1.612",
+          "Couro 1": "1.840",
+          "Couro 2": "2.015"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Banqueta",
+    "Nome": "Studio Mapa.A",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Banqueta",
+    "Nome": "BANQUETA MALU",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Banqueta_75.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9100 - MADEIRA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "ALTA                                            78x50x35": "890",
+          "BAIXA                                                        48x50x35": "850"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Banqueta",
+    "Nome": "BANQUETA BAR RAGAZZA",
+    "Descricao": "Medidas:      A: 96 cm         L: 62 cm          P: 50 cm     AA: 72 cm       AB: 88 cm      AP 26 cm Medidas:      A:84 cm       L: 62 cm        P: 50 cm       AA: 60 cm       AB: 76 cm     AP: 14 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Banqueta_89.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 1103007 Base Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.873",
+          "100 a 400": "2.950",
+          "500 a 700": "3.102",
+          "800 a 900": "3.290",
+          "Couro 1": "3.596",
+          "Couro 2": "4.148"
+        }
+      },
+      {
+        "Descricao": "REF 1103008 Base Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.538",
+          "100 a 400": "3.614",
+          "500 a 700": "3.766",
+          "800 a 900": "3.956",
+          "Couro 1": "4.260",
+          "Couro 2": "4.814"
+        }
+      },
+      {
+        "Descricao": "REF 1103009 Base Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.098",
+          "100 a 400": "2.174",
+          "500 a 700": "2.327",
+          "800 a 900": "2.519",
+          "Couro 1": "2.819",
+          "Couro 2": "4.150"
+        }
+      },
+      {
+        "Descricao": "REF 210099 Base Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.844",
+          "100 a 400": "2.919",
+          "500 a 700": "3.071",
+          "800 a 900": "3.258",
+          "Couro 1": "3.561",
+          "Couro 2": "4.105"
+        }
+      },
+      {
+        "Descricao": "REF 210100 Base Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.501",
+          "100 a 400": "3.577",
+          "500 a 700": "3.728",
+          "800 a 900": "3.918",
+          "Couro 1": "4.219",
+          "Couro 2": "4.765"
+        }
+      },
+      {
+        "Descricao": "REF 210101 Base Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.076",
+          "100 a 400": "2.152",
+          "500 a 700": "2.303",
+          "800 a 900": "2.494",
+          "Couro 1": "2.792",
+          "Couro 2": "4.109"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Banqueta",
+    "Nome": "BANQUETA BAR SONETO",
+    "Descricao": "Medidas:  L: 53 cm       P: 49 cm        A:99 cm        AA: 75 cm        AA: 35,5 cm Medidas:          L:53 cm        P: 49 cm         A: 84 cm          AA: 60 cm           AP: 20,5 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Banqueta_119.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Bases Banq Cad e Polt",
+    "Nome": "BLACK",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bases_Banq_Cad_e_Polt_6.jpg",
+    "Variantes": [
+      {
+        "Descricao": "BLACK",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "510"
+        }
+      },
+      {
+        "Descricao": "PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "640"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bases Banq Cad e Polt",
+    "Nome": "EMY",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bases_Banq_Cad_e_Polt_18.jpg",
+    "Variantes": [
+      {
+        "Descricao": "INOX",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "510"
+        }
+      },
+      {
+        "Descricao": "AÇO CARBONO",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "370"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bases Banq Cad e Polt",
+    "Nome": "EWA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bases_Banq_Cad_e_Polt_30.jpg",
+    "Variantes": [
+      {
+        "Descricao": "ALUMÍNIO",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "285"
+        }
+      },
+      {
+        "Descricao": "PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "402"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Bases Banq Cad e Polt",
+    "Nome": "EWA LAMINADA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Bases_Banq_Cad_e_Polt_41.jpg",
+    "Variantes": [
+      {
+        "Descricao": "LAMINADA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "541"
+        }
+      },
+      {
+        "Descricao": "LAMINADA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "673"
+        }
+      },
+      {
+        "Descricao": "PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "608"
+        }
+      },
+      {
+        "Descricao": "POLIDA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "466"
+        }
+      },
+      {
+        "Descricao": "PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "725"
+        }
+      },
+      {
+        "Descricao": "LAMINADA",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "893"
+        }
+      },
+      {
+        "Descricao": "LAMINADO",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "904"
+        }
+      },
+      {
+        "Descricao": "PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "803"
+        }
+      },
+      {
+        "Descricao": "ALUMINIO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "633"
+        }
+      },
+      {
+        "Descricao": "AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "Preco Unico": "490"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Buffets",
+    "Nome": "BUFFET AMARULA",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 600321",
+        "Medidas": "210x48x75",
+        "Precos": {
+          "Tampo em madeira  lâmina Tipo 1   detalhe tampo vidro 4mm colado": "7.687",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca  detalhe tampo vidro 4mm colado": "8.480",
+          "Tampo em madeira  lâmina Tipo 1   c/ rebaixe 2 cm para marmore": "7.425",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca c/ rebaixe para marmore": "8.190"
+        }
+      },
+      {
+        "Descricao": "REF 600322",
+        "Medidas": "230X48x75",
+        "Precos": {
+          "Tampo em madeira  lâmina Tipo 1   detalhe tampo vidro 4mm colado": "7.940",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca  detalhe tampo vidro 4mm colado": "8.828",
+          "Tampo em madeira  lâmina Tipo 1   c/ rebaixe 2 cm para marmore": "7.686",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca c/ rebaixe para marmore": "8.545"
+        }
+      },
+      {
+        "Descricao": "REF 600323",
+        "Medidas": "250X48x75",
+        "Precos": {
+          "Tampo em madeira  lâmina Tipo 1   detalhe tampo vidro 4mm colado": "8.448",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca  detalhe tampo vidro 4mm colado": "9.193",
+          "Tampo em madeira  lâmina Tipo 1   c/ rebaixe 2 cm para marmore": "8.173",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca c/ rebaixe para marmore": "8.936"
+        }
+      },
+      {
+        "Descricao": "REF 600324",
+        "Medidas": "270X48x75",
+        "Precos": {
+          "Tampo em madeira  lâmina Tipo 1   detalhe tampo vidro 4mm colado": "8.947",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca  detalhe tampo vidro 4mm colado": "9.985",
+          "Tampo em madeira  lâmina Tipo 1   c/ rebaixe 2 cm para marmore": "8.693",
+          "Tampo em madeira  laminada Nogueira/White champagne/ Laca c/ rebaixe para marmore": "9.669"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Buffets",
+    "Nome": "BUFFET KUBO",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 210269",
+        "Medidas": "180X47X75",
+        "Precos": {
+          "Lâminas tipo 1 com portas palha Buriti": "6.632",
+          "Lâminas Nogueira e White Champagne com portas palha Buriti": "7.113",
+          "Lacas com portas palha Buriti": "6.339",
+          "Lâminas tipo 1 com portas palha sextavada": "7.394",
+          "Lâminas Nogueira e White Champagne com portas palha Sextavada": "7.875",
+          "Lacas com portas palha Sextavada": "7.102",
+          "Lâminas tipo 1  Caixote e Portas": "6.137",
+          "Lâminas Nogueira e White Champagne  Caixote e Portas": "5.421",
+          "Lacas  Caixote e Portas": "5.997"
+        }
+      },
+      {
+        "Descricao": "REF 210270",
+        "Medidas": "220X47X75",
+        "Precos": {
+          "Lâminas tipo 1 com portas palha Buriti": "7.627",
+          "Lâminas Nogueira e White Champagne com portas palha Buriti": "8.180",
+          "Lacas com portas palha Buriti": "7.292",
+          "Lâminas tipo 1 com portas palha sextavada": "8.580",
+          "Lâminas Nogueira e White Champagne com portas palha Sextavada": "9.132",
+          "Lacas com portas palha Sextavada": "8.245",
+          "Lâminas tipo 1  Caixote e Portas": "7.058",
+          "Lâminas Nogueira e White Champagne  Caixote e Portas": "6.234",
+          "Lacas  Caixote e Portas": "6.897"
+        }
+      },
+      {
+        "Descricao": "REF 210271",
+        "Medidas": "260X47X75",
+        "Precos": {
+          "Lâminas tipo 1 com portas palha Buriti": "8.291",
+          "Lâminas Nogueira e White Champagne com portas palha Buriti": "8.891",
+          "Lacas com portas palha Buriti": "7.926",
+          "Lâminas tipo 1 com portas palha sextavada": "9.434",
+          "Lâminas Nogueira e White Champagne com portas palha Sextavada": "10.034",
+          "Lacas com portas palha Sextavada": "9.070",
+          "Lâminas tipo 1  Caixote e Portas": "7.671",
+          "Lâminas Nogueira e White Champagne  Caixote e Portas": "6.775",
+          "Lacas  Caixote e Portas": "7.497"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Buffets",
+    "Nome": "BUFFET MANDU",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Buffets_33.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 600325",
+        "Medidas": "230x55,5x83",
+        "Precos": {
+          "Lâmina Tipo 1": "7.821",
+          "Lâmina Nogueira ou Laca": "8.752"
+        }
+      },
+      {
+        "Descricao": "REF 600326",
+        "Medidas": "250x55,5x83",
+        "Precos": {
+          "Lâmina Tipo 1": "8.375",
+          "Lâmina Nogueira ou Laca": "9.249"
+        }
+      },
+      {
+        "Descricao": "REF 600327",
+        "Medidas": "270x55,5x83",
+        "Precos": {
+          "Lâmina Tipo 1": "9.138",
+          "Lâmina Nogueira ou Laca": "10.031"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cabideiros",
+    "Nome": "CABIDEIRO JH",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cabideiros_4.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230004 - Todo Pintado",
+        "Medidas": "Medida: 165x46x42",
+        "Precos": {
+          "Preco Unico": "1.131"
+        }
+      },
+      {
+        "Descricao": "REF 230005 - Aço carbono pintado com madeira tingida",
+        "Medidas": "Medida: 165x46x42",
+        "Precos": {
+          "Preco Unico": "1.169"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cabideiros",
+    "Nome": "CABIDEIRO VALETE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cabideiros_14.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230006 - Todo Pintado",
+        "Medidas": "Medida: 164x50x50",
+        "Precos": {
+          "Preco Unico": "1.525"
+        }
+      },
+      {
+        "Descricao": "REF 230007 - Aço carbono pintado com madeira tingida",
+        "Medidas": "Medida: 164x50x50",
+        "Precos": {
+          "Preco Unico": "1.588"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRAS",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ABBA",
+    "Descricao": "Medidas:                              A: 59,5 cm     L: 59,5 cm     PF: 63,5 cm    AA: 66,5 cm     P: 66,5 cm ",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 613362 PÉS MADEIRA TINGIDA/LACA  COM PONTEIRAS DIANTEIRAS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.562",
+          "100 a 400": "1.638",
+          "500 a 700": "1.782",
+          "800 a 900": "1.971",
+          "Couro 1": "2.443",
+          "Couro 2": "2.864"
+        }
+      },
+      {
+        "Descricao": "REF 613363 PÉS MADEIRA TINGIDA/LACA SEM PONTEIRAS DIANTEIRAS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.436",
+          "100 a 400": "1.517",
+          "500 a 700": "1.659",
+          "800 a 900": "1.847",
+          "Couro 1": "2.319",
+          "Couro 2": "2.741"
+        }
+      },
+      {
+        "Descricao": "REF 613362 PÉS LACA / MICROTEXTURA COM PONTEIRAS DIANTEIRAS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.684",
+          "100 a 400": "1.761",
+          "500 a 700": "1.903",
+          "800 a 900": "2.094",
+          "Couro 1": "2.564",
+          "Couro 2": "2.988"
+        }
+      },
+      {
+        "Descricao": "REF 613362 PÉS LACA / MICROTEXTURA SEM PONTEIRAS DIANTEIRAS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.570",
+          "100 a 400": "1.639",
+          "500 a 700": "1.796",
+          "800 a 900": "1.991",
+          "Couro 1": "2.454",
+          "Couro 2": "2.871"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ALBA",
+    "Descricao": "Medidas:       A: 82,5 cm    L: 52 cm    AA: 47 cm     P: 59,5 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_27.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 600332 PÉS MADEIRA TINGIDA/LACA SEM PONTEIRA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "686",
+          "100 a 400": "744",
+          "500 a 700": "818",
+          "800 a 900": "930",
+          "Couro 1": "1.433",
+          "Couro 2": "1.802"
+        }
+      },
+      {
+        "Descricao": "REF 210102 PÉS MADEIRA TINGIDA /LACA COM PONTEIRA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "972",
+          "100 a 400": "1.030",
+          "500 a 700": "1.103",
+          "800 a 900": "1.216",
+          "Couro 1": "1.718",
+          "Couro 2": "2.088"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA AMELIE",
+    "Descricao": "Medidas :      A: 80 cm     L: 58 cm    P: 61 cm      AA: 47,5 cm       AP: 65,5 cm        AA: 47,5 cm      AB: 65,5 cm Medidas:     AA: 47,5 cm         AB: 65,5 cm ",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 613384 PÉS MADEIRA TINGIDA /LACA -  SEM PONTEIRA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.191",
+          "100 a 400": "1.274",
+          "500 a 700": "1.377",
+          "800 a 900": "1.519",
+          "Couro 1": "1.947",
+          "Couro 2": "2.360"
+        }
+      },
+      {
+        "Descricao": "REF 600333 PÉS MADEIRA TINGIDA /LACA  -  COM PONTEIRA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.395",
+          "100 a 400": "1.478",
+          "500 a 700": "1.581",
+          "800 a 900": "1.725",
+          "Couro 1": "2.149",
+          "Couro 2": "2.564"
+        }
+      },
+      {
+        "Descricao": "REF 210106 BASE GIRATÓRIA ALUMÍNIO SPIDER PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.053",
+          "100 a 400": "2.147",
+          "500 a 700": "2.259",
+          "800 a 900": "2.395",
+          "Couro 1": "2.774",
+          "Couro 2": "3.170"
+        }
+      },
+      {
+        "Descricao": "REF 210107 BASE GIRATÓRIA ALUMÍNIO EWA PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.648",
+          "100 a 400": "1.745",
+          "500 a 700": "1.839",
+          "800 a 900": "1.981",
+          "Couro 1": "2.378",
+          "Couro 2": "2.824"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ARIA",
+    "Descricao": "Medidas:         A: 82cm   L:56cm   P: 55cm   AA: 48cm   AB:66 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_74.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230008 01-099 100 a 400 - Encosto, assento tecido e detalhe externo dos braços e costas couro 1",
+        "Medidas": "",
+        "Precos": {
+          "R$ 1.350": "1.581",
+          "R$ 1.388": "1.619",
+          "R$ 1.480": "1.664",
+          "R$ 1.575": "1.726"
+        }
+      },
+      {
+        "Descricao": "REF 230008 01-099 100 a 400 - Encosto, assento tecido e detalhe externo dos braços e costas couro 2",
+        "Medidas": "",
+        "Precos": {
+          "R$ 1.350": "1.957",
+          "R$ 1.388": "1.977",
+          "R$ 1.480": "2.023",
+          "R$ 1.575": "2.069"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Larissa Diegoli",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ASPEC",
+    "Descricao": "Medidas :      A: 79 cm      L: 61,50 cm      P: 59 cm        AA: 46cm Medidas:               A: 79 cm      L: 61,50 cm        P: 59 cm        AA: 46 cm ",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 600334 AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.290",
+          "100 a 400": "1.356",
+          "500 a 700": "1.422",
+          "800 a 900": "1.660",
+          "Couro 1": "2.033",
+          "Couro 2": "2.608"
+        }
+      },
+      {
+        "Descricao": "REF 600335 AÇO INOX POLIDO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.405",
+          "100 a 400": "1.460",
+          "500 a 700": "1.541",
+          "800 a 900": "1.769",
+          "Couro 1": "2.131",
+          "Couro 2": "2.685"
+        }
+      },
+      {
+        "Descricao": "REF 600336 AÇO INOX TONALIZADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.533",
+          "100 a 400": "1.579",
+          "500 a 700": "1.783",
+          "800 a 900": "2.011",
+          "Couro 1": "2.373",
+          "Couro 2": "2.928"
+        }
+      },
+      {
+        "Descricao": "REF 210104 BASE GIRATÓRIA ALUMÍNIO SPIDER PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.108",
+          "100 a 400": "2.171",
+          "500 a 700": "2.251",
+          "800 a 900": "2.473",
+          "Couro 1": "2.853",
+          "Couro 2": "3.416"
+        }
+      },
+      {
+        "Descricao": "REF 210105 BASE GIRATÓRIA ALUMÍNIO EWA PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.696",
+          "100 a 400": "1.878",
+          "500 a 700": "1.942",
+          "800 a 900": "2.061",
+          "Couro 1": "2.433",
+          "Couro 2": "3.004"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ATIS OFFICE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_119.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 136065",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.883",
+          "100 a 400": "2.916",
+          "500 a 700": "3.023",
+          "800 a 900": "3.167"
+        }
+      },
+      {
+        "Descricao": "REF 70129",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.095",
+          "100 a 400": "3.127",
+          "500 a 700": "3.235",
+          "800 a 900": "3.377"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA BARÃO",
+    "Descricao": "Medidas :            A: 89 cm   L : 50 cm   P : 60 cm  AA: 46 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_136.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 600338 01-099 100 a 400 - Couro 1 Costas e tecido frente",
+        "Medidas": "",
+        "Precos": {
+          "R$ 1.575": "1.865",
+          "R$ 1.617": "1.922",
+          "R$ 1.774": "1.967",
+          "R$ 1.807": "2.061"
+        }
+      },
+      {
+        "Descricao": "REF 600338 01-099 100 a 400 - Couro 2 Costas e tecido frente",
+        "Medidas": "",
+        "Precos": {
+          "R$ 1.575": "2.147",
+          "R$ 1.617": "2.191",
+          "R$ 1.774": "2.251",
+          "R$ 1.807": "2.354"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "LARISSA DIEGOLI",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_150.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA BEE COM BRAÇO",
+    "Descricao": "Medidas :     A: 82 cm      L: 61cm      P: 57cm       AA: 46cm          AB: 66cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_150.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230009 BASE GIRATÓRIA ALUMÍNIO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.411",
+          "100 a 400": "2.445",
+          "500 a 700": "2.551",
+          "800 a 900": "2.640",
+          "Couro 1": "2.915",
+          "Couro 2": "3.682"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA BEE SEM BRAÇO",
+    "Descricao": "Medidas:     A: 82 cm     L: 53 cm     P: 57 cm     AA: 46 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_164.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210100 BASE GIRATÓRIA ALUMÍNIO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.120",
+          "100 a 400": "2.141",
+          "500 a 700": "2.254",
+          "800 a 900": "2.323",
+          "Couro 1": "2.578",
+          "Couro 2": "3.300"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_176.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA BELLA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_176.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9000 REVESTIMENTO - AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.590",
+          "100 a 400": "1.640",
+          "500 a 700": "1.710",
+          "800 a 900": "1.790",
+          "Couro 1": "1.960",
+          "Couro 2": "2.240"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA BEND",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_192.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210275 BASE SPIDER GIRATÓRIA  ALUMÍNIO PINTADA COM REQUADRO ASSENTO INFERIOR  PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.153",
+          "100 a 400": "2.240",
+          "500 a 700": "2.274",
+          "800 a 900": "2.516",
+          "Couro 1": "2.647",
+          "Couro 2": "3.036"
+        }
+      },
+      {
+        "Descricao": "REF 210276 BASE SPIDER GIRATÓRIA  ALUMÍNIO PINTADA COM REQUADRO ASSENTO INFERIOR  ESTOFADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.127",
+          "100 a 400": "2.226",
+          "500 a 700": "2.272",
+          "800 a 900": "2.514",
+          "Couro 1": "2.653",
+          "Couro 2": "3.088"
+        }
+      },
+      {
+        "Descricao": "REF 210277 BASE EWA GIRATÓRIA  ALUMÍNIO PINTADA COM REQUADRO ASSENTO INFERIOR  PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.739",
+          "100 a 400": "1.826",
+          "500 a 700": "1.862",
+          "800 a 900": "2.103",
+          "Couro 1": "2.233",
+          "Couro 2": "2.625"
+        }
+      },
+      {
+        "Descricao": "REF 210278 BASE EWA GIRATÓRIA  ALUMÍNIO PINTADA COM REQUADRO ASSENTO INFERIOR  ESTOFADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.714",
+          "100 a 400": "1.814",
+          "500 a 700": "1.860",
+          "800 a 900": "2.101",
+          "Couro 1": "2.241",
+          "Couro 2": "2.675"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA  BOLICHO ESTOFADA",
+    "Descricao": "Medidas:      A: 80 cm   L: 60 cm   P: 65 cm    AA: 46 cm      AB: 63,5 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_210.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "LARISSA DIEGOLI",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA  BOLICHO RIPADA",
+    "Descricao": "Medidas:      A: 80 cm         L: 60 cm          P: 65 cm        AA: 46 cm           AB: 63,5 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_220.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "LARISSA DIEGOLI",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_230.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA  BUTIA",
+    "Descricao": "Medidas:   A: 80 cm   L: 62 cm   P: 60 cm  AA: 47 cm  AB:58 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_230.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "LARISSA DIEGOLI",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA CEITURE",
+    "Descricao": "Medidas:    A: 83 cm       L: 60 cm        P: 59 cm         AA: 48 cm        AB: 71 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_242.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210009 Cadeira Estofada Base Vetor Giratória",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.583",
+          "100 a 400": "1.709",
+          "500 a 700": "1.871",
+          "800 a 900": "2.026",
+          "Couro 1": "2.501",
+          "Couro 2": "3.136"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA CHARME",
+    "Descricao": "Medidas:     A: 83 cm     L: 51 cm        P: 57 cm       AA: 46 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_255.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 125047 PÉS MADEIRA TINGIDA/LACA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "922",
+          "100 a 400": "996",
+          "500 a 700": "1.088",
+          "800 a 900": "1.205",
+          "Couro 1": "1.484",
+          "Couro 2": "1.833"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA CHEERS FIXA",
+    "Descricao": "Medidas :      A: 78 cm      L: 61 cm      P: 60 cm      AA: 47 cm       AB: 70 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_265.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230010 PÉS AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.541",
+          "100 a 400": "1.579",
+          "500 a 700": "1.693",
+          "800 a 900": "1.804",
+          "Couro 1": "2.109",
+          "Couro 2": "2.948"
+        }
+      },
+      {
+        "Descricao": "REF 230011 PÉS AÇO INOX POLIDO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.906",
+          "100 a 400": "1.944",
+          "500 a 700": "2.058",
+          "800 a 900": "2.170",
+          "Couro 1": "2.475",
+          "Couro 2": "3.313"
+        }
+      },
+      {
+        "Descricao": "REF 230012 PÉS AÇO INOX TONALIZADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.994",
+          "100 a 400": "2.033",
+          "500 a 700": "2.147",
+          "800 a 900": "2.259",
+          "Couro 1": "2.564",
+          "Couro 2": "3.402"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_279.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA CHEERS BEETLE",
+    "Descricao": "Medidas com Base Beetle :      A: 76/86 cm       L: 61 cm      P:  60 cm        AB: 73/83cm       AA:  45/56 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_279.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230014 BASE BEETLE ALUMÍNIO PINTADO COM RODÍZIOS E REGULAGEM DE ALTURA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.570",
+          "100 a 400": "2.608",
+          "500 a 700": "2.723",
+          "800 a 900": "2.826",
+          "Couro 1": "3.169",
+          "Couro 2": "3.970"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_290.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA CHEERS SPIDER",
+    "Descricao": "Medidas Para Base Spider :   A: 79 cm    L: 61 cm      P: 60 cm          AB: 70 cm       AA: 47 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_290.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230013 BASE SPIDER ALUMÍNIO PINTADO SEM RODÍZIOS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.253",
+          "100 a 400": "2.290",
+          "500 a 700": "2.405",
+          "800 a 900": "2.509",
+          "Couro 1": "2.851",
+          "Couro 2": "3.652"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_302.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA DENSE",
+    "Descricao": "Medidas     A: 82     L: 50     P: 58     AA: 45 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_302.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9001 REVESTIMENTO - BASE GIRATÓRIA EM AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.155",
+          "100 a 400": "1.234",
+          "500 a 700": "1.375",
+          "800 a 900": "1.502",
+          "Couro 1": "1.635",
+          "Couro 2": "1.924"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "BASE H",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_317.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA DENSE COM BRAÇO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_317.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9002 REVESTIMENTO - BASE GIRATÓRIA EM AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.594",
+          "100 a 400": "1.632",
+          "500 a 700": "1.690",
+          "800 a 900": "1.794",
+          "Couro 1": "1.889",
+          "Couro 2": "2.154"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "BASE H",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA DIZ",
+    "Descricao": "Medidas:    A: 83 cm       L: 51 cm         P: 57 cm          AA: 46 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_335.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 136062 BASE MADEIRA TINGIDA/LACA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.221",
+          "100 a 400": "1.286",
+          "500 a 700": "1.378",
+          "800 a 900": "1.487",
+          "Couro 1": "1.752",
+          "Couro 2": "2.086"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ELLA",
+    "Descricao": "Medidas     A: 77     L: 55     P: 58     AA: 46   AB: 73 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_344.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9003 REVESTIMENTO - MADEIRA MACIÇA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "973",
+          "100 a 400": "1.035",
+          "500 a 700": "1.100",
+          "800 a 900": "1.210",
+          "Couro 1": "1.300",
+          "Couro 2": "1.500"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ELLEN",
+    "Descricao": "Medidas     A: 78     L: 50     P: 58     AA: 46 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_358.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF9004 REVESTIMENTO - MADEIRA MACIÇA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "960",
+          "100 a 400": "996",
+          "500 a 700": "1.040",
+          "800 a 900": "1.160",
+          "Couro 1": "1.320",
+          "Couro 2": "1.520"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA ELY",
+    "Descricao": "Medidas Base H         A: 84     L:54      P:58      AB:64     AA:46 Medidas PIPE         A: 79/89    L:54      P:64      AB: 61/71     AA: 41/51 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_370.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9005 REVESTIMENTO - BASE H GIRATÓRIA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.286",
+          "100 a 400": "1.407",
+          "500 a 700": "1.460",
+          "800 a 900": "1.506",
+          "Couro 1": "1.584",
+          "Couro 2": "1.767"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "BASE H",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_391.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA EVELYN",
+    "Descricao": "Medidas     A: 78     L: 50     P: 58     AA: 46 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_391.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9006 REVESTIMENTO - MADEIRA MACIÇA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "955",
+          "100 a 400": "990",
+          "500 a 700": "1.027",
+          "800 a 900": "1.125",
+          "Couro 1": "1.285",
+          "Couro 2": "1.483"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA FIGATA",
+    "Descricao": "Medidas     A: 75     L: 59     P: 57     AA: 46    AB: 72 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_405.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9007 REVESTIMENTO - AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.396",
+          "100 a 400": "1.507",
+          "500 a 700": "1.551",
+          "800 a 900": "1.631",
+          "Couro 1": "1.803",
+          "Couro 2": "2.003"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA FREELA",
+    "Descricao": "Medidas :     A: 81 cm       L: 55 cm        P: 64 cm       AA: 48 cm            AB: 67 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_423.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210283 BASE SPIDER GIRATÓRIA ALUMÍNIO PINTADA  COM RODÍZIOS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.236",
+          "100 a 400": "2.300",
+          "500 a 700": "2.427",
+          "800 a 900": "2.580",
+          "Couro 1": "2.706",
+          "Couro 2": "3.043"
+        }
+      },
+      {
+        "Descricao": "REF 210284 BASE SPIDER GIRATÓRIA ALUMÍNIO PINTADA SEM RODÍZIOS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.109",
+          "100 a 400": "2.173",
+          "500 a 700": "2.300",
+          "800 a 900": "2.401",
+          "Couro 1": "2.528",
+          "Couro 2": "2.878"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_433.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA GEORGIA",
+    "Descricao": "MEDIDAS SEM BRAÇO Medidas:      A: 81,5 cm        L: 52 cm         P: 59,5 cm         AA: 47 cm MEDIDAS COM BRAÇO Medidas:        A: 81,5 cm       L: 60 cm      P: 59,5 cm      AA: 47 cm      AB: 67 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_433.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 613394 BASE LUNE GIRATÓRIA - LAMINADA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.980",
+          "100 a 400": "2.033",
+          "500 a 700": "2.221",
+          "800 a 900": "2.408",
+          "Couro 1": "2.576",
+          "Couro 2": "2.966"
+        }
+      },
+      {
+        "Descricao": "REF 613395 BASE LUNE GIRATÓRIA - PINTADA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.510",
+          "100 a 400": "1.569",
+          "500 a 700": "1.756",
+          "800 a 900": "1.939",
+          "Couro 1": "2.295",
+          "Couro 2": "2.704"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA HARP",
+    "Descricao": "Medidas:    A: 81 cm        L: 53,5 cm         P: 61 cm          AA: 46,5 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_459.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 613398 PÉS MADEIRA TINGIDA/LACA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.227",
+          "100 a 400": "1.321",
+          "500 a 700": "1.426",
+          "800 a 900": "1.533",
+          "Couro 1": "1.827",
+          "Couro 2": "2.133"
+        }
+      },
+      {
+        "Descricao": "REF 613399 PÉS MADEIRA TINGIDA/LACA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "941",
+          "100 a 400": "1.034",
+          "500 a 700": "1.136",
+          "800 a 900": "1.250",
+          "Couro 1": "1.540",
+          "Couro 2": "1.867"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA JACINTA COM BRAÇO",
+    "Descricao": "Medidas:     A: 79 cm     L: 55 cm       P: 62 cm       AA: 47 cm         AB: 63 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_471.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230015 Estrutura Aço Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.661",
+          "100 a 400": "2.699",
+          "500 a 700": "2.803",
+          "800 a 900": "2.864",
+          "Couro 1": "3.093",
+          "Couro 2": "3.744"
+        }
+      },
+      {
+        "Descricao": "REF 230016 Estrutura Aço Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.826",
+          "100 a 400": "2.864",
+          "500 a 700": "2.969",
+          "800 a 900": "3.029",
+          "Couro 1": "3.258",
+          "Couro 2": "3.909"
+        }
+      },
+      {
+        "Descricao": "REF 230017 Estrutura Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.092",
+          "100 a 400": "2.130",
+          "500 a 700": "2.234",
+          "800 a 900": "2.295",
+          "Couro 1": "2.523",
+          "Couro 2": "3.174"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Larissa Diegoli",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_485.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA JACINTA SEM BRAÇO",
+    "Descricao": "Medidas:          A: 79 cm       L: 55 cm       P: 58 cm       AA: 47 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_485.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230018 Base Aço Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.226",
+          "100 a 400": "2.265",
+          "500 a 700": "2.369",
+          "800 a 900": "2.443",
+          "Couro 1": "2.672",
+          "Couro 2": "3.324"
+        }
+      },
+      {
+        "Descricao": "REF 230019 Base Aço Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.354",
+          "100 a 400": "2.393",
+          "500 a 700": "2.496",
+          "800 a 900": "2.570",
+          "Couro 1": "2.798",
+          "Couro 2": "3.451"
+        }
+      },
+      {
+        "Descricao": "REF 230020 Base Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.731",
+          "100 a 400": "1.770",
+          "500 a 700": "1.873",
+          "800 a 900": "1.947",
+          "Couro 1": "2.176",
+          "Couro 2": "2.827"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Larissa Diegoli",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_500.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA JULIA",
+    "Descricao": "Medidas:     A: 79 cm       L: 60 cm     P: 60 cm     AA: 46 cm     AB: 66 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_500.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Pedro Mendes",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA LUNA",
+    "Descricao": "Medidas:    A: 81 cm     L: 49 cm     P: 55,5 cm      AA: 45 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_510.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210285 Estrutura  Aço Carbono encosto Estofado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "927",
+          "100 a 400": "987",
+          "500 a 700": "1.048",
+          "800 a 900": "1.187",
+          "Couro 1": "1.287",
+          "Couro 2": "1.460"
+        }
+      },
+      {
+        "Descricao": "REF 210286 Estrutura Aço Carbono encosto palha Buriti",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "884",
+          "100 a 400": "923",
+          "500 a 700": "987",
+          "800 a 900": "1.122",
+          "Couro 1": "1.287",
+          "Couro 2": "1.571"
+        }
+      },
+      {
+        "Descricao": "REF 210287 Estrutura Aço Carbono encosto palha Sextavada",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.088",
+          "100 a 400": "1.126",
+          "500 a 700": "1.179",
+          "800 a 900": "1.315",
+          "Couro 1": "1.541",
+          "Couro 2": "1.761"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Studio Mapa.A",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA MALBEC",
+    "Descricao": "Medidas     A: 85     L: 59     P: 60     AA: 46    AB: 68 ",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 9008 REVESTIMENTO - BASE H GIRATÓRIA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.116",
+          "100 a 400": "2.137",
+          "500 a 700": "2.279",
+          "800 a 900": "2.535",
+          "Couro 1": "2.839",
+          "Couro 2": "3.253"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "BASE ESQUI",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_553.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA MOOCA",
+    "Descricao": "Medidas:     A: 80 cm       L: 62 cm       P: 58,5 cm      AA: 49,5 cm       AB: 68 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_553.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 613403 Base Aço Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.621",
+          "100 a 400": "1.827",
+          "500 a 700": "1.940",
+          "800 a 900": "2.126",
+          "Couro 1": "2.538",
+          "Couro 2": "2.947"
+        }
+      },
+      {
+        "Descricao": "REF 613404 Base Aço Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.827",
+          "100 a 400": "2.011",
+          "500 a 700": "2.248",
+          "800 a 900": "2.434",
+          "Couro 1": "2.334",
+          "Couro 2": "3.256"
+        }
+      },
+      {
+        "Descricao": "REF 613405 Base Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.179",
+          "100 a 400": "1.392",
+          "500 a 700": "1.506",
+          "800 a 900": "1.692",
+          "Couro 1": "2.102",
+          "Couro 2": "2.512"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA OSCA",
+    "Descricao": "Medidas:    A: 82 cm       L: 50 cm         AA: 47 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_568.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230022 Pés madeira laqueada ou tingida suporte encosto em Aço Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.218",
+          "100 a 400": "1.243",
+          "500 a 700": "1.307",
+          "800 a 900": "1.372",
+          "Couro 1": "1.525",
+          "Couro 2": "2.097"
+        }
+      },
+      {
+        "Descricao": "REF 230023 Pés madeira laqueada ou tingida suporte encosto em Aço Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.268",
+          "100 a 400": "1.294",
+          "500 a 700": "1.357",
+          "800 a 900": "1.423",
+          "Couro 1": "1.575",
+          "Couro 2": "2.147"
+        }
+      },
+      {
+        "Descricao": "REF 230024 Pés madeira laqueada ou tingida suporte encosto em Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.065",
+          "100 a 400": "1.090",
+          "500 a 700": "1.154",
+          "800 a 900": "1.220",
+          "Couro 1": "1.372",
+          "Couro 2": "1.944"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA PILAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_584.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9010 REVESTIMENTO - AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.479",
+          "100 a 400": "1.543",
+          "500 a 700": "1.692",
+          "800 a 900": "1.862",
+          "Couro 1": "2.193",
+          "Couro 2": "2.667"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA PRINCESS",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_600.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9011 REVESTIMENTO - MADEIRA MACIÇA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.390",
+          "100 a 400": "1.457",
+          "500 a 700": "1.498",
+          "800 a 900": "1.590",
+          "Couro 1": "1.748",
+          "Couro 2": "1.990"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA PUPILA",
+    "Descricao": "Medidas:    A: 79,5 cm       L: 58 cm        P: 63,5       AA: 45,5 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_617.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 613416 4 Pés Estofados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.560",
+          "100 a 400": "1.638",
+          "500 a 700": "1.782",
+          "800 a 900": "1.971",
+          "Couro 1": "2.443",
+          "Couro 2": "2.864"
+        }
+      },
+      {
+        "Descricao": "REF 613417 4 Pés Tingidos / Laca",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.416",
+          "100 a 400": "1.478",
+          "500 a 700": "1.638",
+          "800 a 900": "1.826",
+          "Couro 1": "2.299",
+          "Couro 2": "2.723"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA RAGAZZA COM BRAÇO",
+    "Descricao": "Medidas:    A: 75,5 cm          L: 61,5 cm          P: 56 cm          AA: 46 cm          AB: 67 cm ",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 237063 Base Aço Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.327",
+          "100 a 400": "2.400",
+          "500 a 700": "2.566",
+          "800 a 900": "2.763",
+          "Couro 1": "3.143",
+          "Couro 2": "3.681"
+        }
+      },
+      {
+        "Descricao": "REF 237064 Base Aço Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.717",
+          "100 a 400": "2.892",
+          "500 a 700": "3.124",
+          "800 a 900": "3.323",
+          "Couro 1": "3.645",
+          "Couro 2": "4.241"
+        }
+      },
+      {
+        "Descricao": "REF 237065 Base Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.692",
+          "100 a 400": "1.766",
+          "500 a 700": "1.936",
+          "800 a 900": "2.130",
+          "Couro 1": "2.509",
+          "Couro 2": "3.051"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA S60",
+    "Descricao": "Medidas:       A: 81 cm          L: 49 cm            P: 56 cm                 AA: 45 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_648.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230025 Pés madeira tingida com  detalhe nas costas em  Aço Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.777",
+          "100 a 400": "1.785",
+          "500 a 700": "1.829",
+          "800 a 900": "1.893",
+          "Couro 1": "1.994",
+          "Couro 2": "2.488"
+        }
+      },
+      {
+        "Descricao": "REF 230026 Pés madeira tingida com  detalhe nas costas em Aço Carbono Pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.522",
+          "100 a 400": "1.531",
+          "500 a 700": "1.575",
+          "800 a 900": "1.639",
+          "Couro 1": "1.740",
+          "Couro 2": "2.234"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Stark",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_661.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA SONETO",
+    "Descricao": "Medidas:       A: 76 cm           L: 55,5 cm              P: 62,5 cm               AA: 49 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_661.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 600348 ESTRUTURA MADEIRA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.179",
+          "100 a 400": "1.251",
+          "500 a 700": "1.300",
+          "800 a 900": "1.441",
+          "Couro 1": "1.828",
+          "Couro 2": "2.235"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA SOPHIA",
+    "Descricao": "Medidas     A: 80     L: 50     P: 56     AA: 46 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_675.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9012 REVESTIMENTO - MADEIRA MACIÇA E PÉS REVESTIDO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.045",
+          "100 a 400": "1.100",
+          "500 a 700": "1.177",
+          "800 a 900": "1.298",
+          "Couro 1": "1.386",
+          "Couro 2": "1.612"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA SORT",
+    "Descricao": "Medidas:        A: 83 cm               L: 58 cm                  P: 58 cm                AA: 46 cm                 AB: 65 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_690.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 136069 Base ZETA Giratória (tingida) COM BRAÇO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.275",
+          "100 a 400": "1.341",
+          "500 a 700": "1.392",
+          "800 a 900": "1.575",
+          "Couro 1": "1.854",
+          "Couro 2": "2.319"
+        }
+      },
+      {
+        "Descricao": "REF 613244 Base ZETA Giratória (tingida) SEM BRAÇO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "956",
+          "100 a 400": "1.023",
+          "500 a 700": "1.076",
+          "800 a 900": "1.262",
+          "Couro 1": "1.540",
+          "Couro 2": "2.002"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA SOUL",
+    "Descricao": "Medidas:         A:79 cm               L: 53 cm                  P: 59 cm                     AA: 46 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_703.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230027 Estrutura Aço carbono pintado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.086",
+          "100 a 400": "1.122",
+          "500 a 700": "1.203",
+          "800 a 900": "1.383",
+          "Couro 1": "1.614",
+          "Couro 2": "2.094"
+        }
+      },
+      {
+        "Descricao": "REF 230028 Estrutura Inox Polido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.624",
+          "100 a 400": "1.662",
+          "500 a 700": "1.731",
+          "800 a 900": "1.833",
+          "Couro 1": "2.069",
+          "Couro 2": "2.717"
+        }
+      },
+      {
+        "Descricao": "REF 230029 Estrutura Inox Tonalizado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.777",
+          "100 a 400": "1.815",
+          "500 a 700": "1.884",
+          "800 a 900": "1.986",
+          "Couro 1": "2.221",
+          "Couro 2": "2.869"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Studio Mapa.A",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA SWEET MORNING",
+    "Descricao": "Medidas:       A: 84 cm      L: 56 cm         P: 61 cm          AA: 46 cm          AB: 62 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_721.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "Deivid Almeida",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA STELLA",
+    "Descricao": "Medidas     A: 80     L: 55     P: 57     AA: 46 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_737.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9013 REVESTIMENTO - MADEIRA MACIÇA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.247",
+          "100 a 400": "1.289",
+          "500 a 700": "1.357",
+          "800 a 900": "1.455",
+          "Couro 1": "1.570",
+          "Couro 2": "1.780"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA STELLA COM BRAÇO",
+    "Descricao": "Medidas    A: 77     L: 62     P: 58     AA: 46    AB: 70 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_752.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9014 REVESTIMENTO - MADEIRA MACIÇA TINGIDA -           3 PÉS",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.392",
+          "100 a 400": "1.441",
+          "500 a 700": "1.488",
+          "800 a 900": "1.556",
+          "Couro 1": "1.658",
+          "Couro 2": "1.870"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA URBI",
+    "Descricao": "Medidas    A: 80     L: 49     P: 54     AA: 46 ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_767.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9015 REVESTIMENTO - MADEIRA MACIÇA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "998",
+          "100 a 400": "1.042",
+          "500 a 700": "1.100",
+          "800 a 900": "1.167",
+          "Couro 1": "1.257",
+          "Couro 2": "1.390"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA VINCHA",
+    "Descricao": "Medidas:       A: 80 cm           L: 48 cm           P: 60 cm            A: 46 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini_Cadeiras_781.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 600349 ESTRUTURA MADEIRA TINGIDA",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.023",
+          "100 a 400": "1.063",
+          "500 a 700": "1.126",
+          "800 a 900": "1.268",
+          "Couro 1": "1.417",
+          "Couro 2": "1.575"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "LARISSA DIEGOLI",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Cadeiras",
+    "Nome": "CADEIRA VIVIAN",
+    "Descricao": "Medidas     A: 86     L: 50     P: 54     AA: 46 ",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 9016 REVESTIMENTO - BASE ESQUI GIRATÓRIA AÇO CARBONO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.553",
+          "100 a 400": "1.624",
+          "500 a 700": "1.706",
+          "800 a 900": "1.882",
+          "Couro 1": "2.096",
+          "Couro 2": "2.348"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Carrinhos",
+    "Nome": "CARRINHO  CATERPILAR",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 210307 - ESTRUTURA AÇO CARBONO PINTADO - Laminado Tipo 1",
+        "Medidas": "121X51X81",
+        "Precos": {
+          "Preco Unico": "3.418"
+        }
+      },
+      {
+        "Descricao": "REF 210307 - ESTRUTURA AÇO CARBONO PINTADO - Laminado Nogueira /white Champagne",
+        "Medidas": "121X51X81",
+        "Precos": {
+          "Preco Unico": "3.571"
+        }
+      },
+      {
+        "Descricao": "REF 210307 - ESTRUTURA AÇO CARBONO PINTADO - Lacas",
+        "Medidas": "121X51X81",
+        "Precos": {
+          "Preco Unico": "3.482"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Carrinhos",
+    "Nome": "CARRINHO KAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Carrinhos_30.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 70458 - Tampos Lâmina Tipo 1 ou laca",
+        "Medidas": "101 X 50 X 75",
+        "Precos": {
+          "Roda acrílico sem bandeja": "3.051",
+          "Roda acrílico com bandeja": "3.484",
+          "Roda Laminada / Laca sem bandeja": "3.003",
+          "Roda Laminada/ Laca com bandeja": "3.434"
+        }
+      },
+      {
+        "Descricao": "REF 70458 - Tampo Nogueira ou White Champagne",
+        "Medidas": "101 X 50 X 75",
+        "Precos": {
+          "Roda acrílico sem bandeja": "3.205",
+          "Roda acrílico com bandeja": "3.656",
+          "Roda Laminada / Laca sem bandeja": "3.154",
+          "Roda Laminada/ Laca com bandeja": "3.605"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Carrinhos",
+    "Nome": "CARRINHO SERVANT",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Carrinhos_43.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210016 - BASE INOX PINTADO MICROTEXTURA COM PUXADOR CENTRAL OU TOTAL COM CAIXOTE DE VIDRO SUP 8MM - Laminado",
+        "Medidas": "112X48X74,5",
+        "Precos": {
+          "Preco Unico": "5.712"
+        }
+      },
+      {
+        "Descricao": "REF 210016 - BASE INOX PINTADO MICROTEXTURA COM PUXADOR CENTRAL OU TOTAL COM CAIXOTE DE VIDRO SUP 8MM - Laminado Nogueira /white Champagne",
+        "Medidas": "112X48X74,5",
+        "Precos": {
+          "Preco Unico": "5.997"
+        }
+      },
+      {
+        "Descricao": "REF 210017 - BASE INOX POLIDO COM PUXADOR CENTRAL OU TOTAL COM CAIXOTE DE VIDRO SUP 8MM - Laminado",
+        "Medidas": "112X48X74,5",
+        "Precos": {
+          "Preco Unico": "5.258"
+        }
+      },
+      {
+        "Descricao": "REF 210017 - BASE INOX POLIDO COM PUXADOR CENTRAL OU TOTAL COM CAIXOTE DE VIDRO SUP 8MM - Laminado Nogueira /white Champagne",
+        "Medidas": "112X48X74,5",
+        "Precos": {
+          "Preco Unico": "5.521"
+        }
+      },
+      {
+        "Descricao": "REF 210018 - BASE INOX TONALIZADO  COM PUXADOR CENTRAL OU TOTAL COM CAIXOTE DE VIDRO SUP 8MM - Lamina Tipo 1 ou Laca",
+        "Medidas": "112X48X74,5",
+        "Precos": {
+          "Preco Unico": "6.152"
+        }
+      },
+      {
+        "Descricao": "REF 210018 - BASE INOX TONALIZADO  COM PUXADOR CENTRAL OU TOTAL COM CAIXOTE DE VIDRO SUP 8MM - Laminado Nogueira /white Champagne",
+        "Medidas": "112X48X74,5",
+        "Precos": {
+          "Preco Unico": "6.460"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Carrinhos",
+    "Nome": "CARRINHO TRENTO",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Dormitórios",
+    "Nome": "CÔMODA CERES",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Dormitórios_6.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 600361 - Lâmina Tipo 1",
+        "Medidas": "120x49x93",
+        "Precos": {
+          "Preco Unico": "6.137"
+        }
+      },
+      {
+        "Descricao": "REF 600361 - Lâmina Nogueira/White Champagne/ Laca",
+        "Medidas": "120x49x93",
+        "Precos": {
+          "Preco Unico": "6.514"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Dormitórios",
+    "Nome": "MESA CABECEIRA AFETO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Dormitórios_18.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 600359 - Lâmina Tipo 1",
+        "Medidas": "80x49x55",
+        "Precos": {
+          "Preco Unico": "4.010"
+        }
+      },
+      {
+        "Descricao": "REF 600359 - Lâmina Nogueira/White Champagne/Laca",
+        "Medidas": "80x49x55",
+        "Precos": {
+          "Preco Unico": "4.254"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Dormitórios",
+    "Nome": "MESA CABECEIRA ALFREDO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Dormitórios_28.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 613822 - Lâmina tipo 1",
+        "Medidas": "55X60h",
+        "Precos": {
+          "Preco Unico": "3.057"
+        }
+      },
+      {
+        "Descricao": "REF 613822 - Estrutura  Nogueira/ white Champagne/ laca",
+        "Medidas": "55X60h",
+        "Precos": {
+          "Preco Unico": "3.391"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Dormitórios",
+    "Nome": "MESA CABECEIRA AMADO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Dormitórios_42.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 600360 - Pés aço carbono pintado/ Caixote com Gaveta em Lâmina Tipo 1/Puxador pintado ou tonalizado.",
+        "Medidas": "80x50x55",
+        "Precos": {
+          "Preco Unico": "4.056"
+        }
+      },
+      {
+        "Descricao": "REF 600360 - Pés aço inox polido  / Caixote com Gaveta em Lâmina Tipo 1 / Puxador pintado ou tonalizado.",
+        "Medidas": "80x50x55",
+        "Precos": {
+          "Preco Unico": "4.337"
+        }
+      },
+      {
+        "Descricao": "REF 600360 - Pés aço inox tonalizado  / Caixote com Gaveta em Lâmina Tipo 1/ Puxador pintado ou tonalizado.",
+        "Medidas": "80x50x55",
+        "Precos": {
+          "Preco Unico": "4.612"
+        }
+      },
+      {
+        "Descricao": "REF 600360 - Pés aço carbono pintado / Caixote com Gaveta em Lâmina nogueira / white champagne / laca/ Puxador pintado ou tonalizado.",
+        "Medidas": "80x50x55",
+        "Precos": {
+          "Preco Unico": "4.213"
+        }
+      },
+      {
+        "Descricao": "REF 600360 - Pés aço inox polido  / Caixote com Gaveta  em Lâmina nogueira / white champagne / laca/ Puxador pintado ou tonalizado.",
+        "Medidas": "80x50x55",
+        "Precos": {
+          "Preco Unico": "4.518"
+        }
+      },
+      {
+        "Descricao": "REF 600360 - Pés aço inox tonalizado  / Caixote com Gaveta Lamina nogueira / white champagne / laca/ Puxador pintado ou tonalizado.",
+        "Medidas": "80x50x55",
+        "Precos": {
+          "Preco Unico": "4.675"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Dormitórios",
+    "Nome": "MESA CABECEIRA CIRO RIPADA PORTAS",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Dormitórios_54.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Dormitórios",
+    "Nome": "MESA CABECEIRA CIRO RIPADA GAVETÃO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Dormitórios_65.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Dormitórios",
+    "Nome": "MESA CABECEIRA RAGAZZO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Dormitórios_116.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF INOX POLIDO - Lâmina Tipo 1",
+        "Medidas": "REF: 613824",
+        "Precos": {
+          "Preco Unico": "3.879"
+        }
+      },
+      {
+        "Descricao": "REF INOX POLIDO - Lâmina Nogueira /white Champagne / Laca",
+        "Medidas": "REF: 613824",
+        "Precos": {
+          "Preco Unico": "3.879"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Espelhos",
+    "Nome": "PENTEADEIRA TALIA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Espelhos_6.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF  - Espelho Prata",
+        "Medidas": "65X25X165",
+        "Precos": {
+          "Preco Unico": "2.221"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Móvel Bar",
+    "Nome": "MÓVEL BAR CIRO RIPADA PORTAS LAQUEADAS",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Móvel_Bar_6.png",
+    "Variantes": [
+      {
+        "Descricao": "600379 - Corpo Lamin Tipo 1/ porta MDF LAQUEADA",
+        "Medidas": "120x54x82,5",
+        "Precos": {
+          "Preco Unico": "4.458"
+        }
+      },
+      {
+        "Descricao": "600379 - Corpo todo Laqueado",
+        "Medidas": "120x54x82,5",
+        "Precos": {
+          "Preco Unico": "4.831"
+        }
+      },
+      {
+        "Descricao": "600379 - Corpo Lamin Nogueira/porta MDF LAQUEADA",
+        "Medidas": "120x54x82,5",
+        "Precos": {
+          "Preco Unico": "4.756"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Móvel Bar",
+    "Nome": "MÓVEL BAR CIRO RIPADA GAVETÃO LAQUEADO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Móvel_Bar_14.png",
+    "Variantes": [
+      {
+        "Descricao": "600380 - Corpo Lamin Tipo 1/ Frente de Gaveta LAQUEADA",
+        "Medidas": "120x54x82,5",
+        "Precos": {
+          "Preco Unico": "4.627"
+        }
+      },
+      {
+        "Descricao": "600380 - Corpo todo Laqueado",
+        "Medidas": "120x54x82,5",
+        "Precos": {
+          "Preco Unico": "4.998"
+        }
+      },
+      {
+        "Descricao": "600380 - Corpo Lamin Nogueira/ Frente de Gaveta LAQUEADA",
+        "Medidas": "120x54x82,5",
+        "Precos": {
+          "Preco Unico": "4.925"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Móvel Bar",
+    "Nome": "MOVEL BAR HARPA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Móvel_Bar_24.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230038 - Estrutura pés aço carbono pintado. Detalhe entre as portas em Inox tonalizado. Caixote, gaveta interna e portas laminadas. - Lâmina 1",
+        "Medidas": "110x47x80 cm",
+        "Precos": {
+          "Preco Unico": "5.507"
+        }
+      },
+      {
+        "Descricao": "REF 230038 - Estrutura pés aço carbono pintado. Detalhe entre as portas em Inox tonalizado. Caixote, gaveta interna e portas laminadas. - Lâmina 2",
+        "Medidas": "110x47x80 cm",
+        "Precos": {
+          "Preco Unico": "6.269"
+        }
+      },
+      {
+        "Descricao": "REF 230039 - Estrutura pés aço carbono pintado. Detalhe entre as portas em Inox tonalizado. Caixote, gaveta interna e portas pintadas. - Lacas",
+        "Medidas": "110x47x80 cm",
+        "Precos": {
+          "Preco Unico": "5.067"
+        }
+      },
+      {
+        "Descricao": "REF 230040 - Estrutura pés e detalhe entre portas em inox tonalizado. caixote, gaveta interna e portas laminados. - Lâmina 1",
+        "Medidas": "110x47x80 cm",
+        "Precos": {
+          "Preco Unico": "6.651"
+        }
+      },
+      {
+        "Descricao": "REF 230040 - Estrutura pés e detalhe entre portas em inox tonalizado. caixote, gaveta interna e portas laminados. - Lâmina 2",
+        "Medidas": "110x47x80 cm",
+        "Precos": {
+          "Preco Unico": "7.413"
+        }
+      },
+      {
+        "Descricao": "REF 230041 - Estrutura pés e detalhe entre portas em inox tonalizados. caixote, gaveta interna e portas pintadas. - Lacas",
+        "Medidas": "110x47x80 cm",
+        "Precos": {
+          "Preco Unico": "6.211"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO AMORFE",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 210314 - PES AÇO CARBONO PINTADO",
+        "Medidas": "132x102x32",
+        "Precos": {
+          "Laminado  Tipo 1": "2.669",
+          "Laminado Nogueira / white Champagne": "3.024",
+          "Lacas": "2.795"
+        }
+      },
+      {
+        "Descricao": "REF 210315 - PES AÇO CARBONO PINTADO",
+        "Medidas": "111x83x23",
+        "Precos": {
+          "Laminado  Tipo 1": "2.020",
+          "Laminado Nogueira / white Champagne": "2.236",
+          "Lacas": "2.107"
+        }
+      },
+      {
+        "Descricao": "REF 210316 - PES INOX POLIDO",
+        "Medidas": "132x102x32",
+        "Precos": {
+          "Laminado  Tipo 1": "3.303",
+          "Laminado Nogueira / white Champagne": "3.659",
+          "Lacas": "3.431"
+        }
+      },
+      {
+        "Descricao": "REF 210317 - PES INOX POLIDO",
+        "Medidas": "111x83x23",
+        "Precos": {
+          "Laminado  Tipo 1": "2.655",
+          "Laminado Nogueira / white Champagne": "2.871",
+          "Lacas": "2.742"
+        }
+      },
+      {
+        "Descricao": "REF 210318 - PES INOX TONALIZADO",
+        "Medidas": "132x102x32",
+        "Precos": {
+          "Laminado  Tipo 1": "3.494",
+          "Laminado Nogueira / white Champagne": "3.850",
+          "Lacas": "3.621"
+        }
+      },
+      {
+        "Descricao": "REF 210319 - PES INOX TONALIZADO",
+        "Medidas": "111x83x23",
+        "Precos": {
+          "Laminado  Tipo 1": "2.846",
+          "Laminado Nogueira / white Champagne": "3.062",
+          "Lacas": "2.933"
+        }
+      },
+      {
+        "Descricao": "REF 70330 - BASE PÉS PINTADOS",
+        "Medidas": "70X23h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "2.677",
+          "Espelho Prata": "2.736",
+          "Espelho Bronze": "2.825",
+          "Lâmina Tipo 1 / Laca": "2.435",
+          "Lâmina Nogueira /white Champagne": "2.680",
+          "Vidro Extra Clear pintado": "2.916"
+        }
+      },
+      {
+        "Descricao": "REF 70334 - BASE PÉS PINTADOS",
+        "Medidas": "70x29h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "2.741",
+          "Espelho Prata": "2.802",
+          "Espelho Bronze": "2.890",
+          "Lâmina Tipo 1 / Laca": "2.503",
+          "Lâmina Nogueira /white Champagne": "2.753",
+          "Vidro Extra Clear pintado": "2.981"
+        }
+      },
+      {
+        "Descricao": "REF 70338 - BASE PÉS PINTADOS",
+        "Medidas": "90x23h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.088",
+          "Espelho Prata": "3.192",
+          "Espelho Bronze": "3.311",
+          "Lâmina Tipo 1 / Laca": "3.088",
+          "Lâmina Nogueira /white Champagne": "3.397",
+          "Vidro Extra Clear pintado": "3.487"
+        }
+      },
+      {
+        "Descricao": "REF 70342 - BASE PÉS PINTADOS",
+        "Medidas": "90x29h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.155",
+          "Espelho Prata": "3.259",
+          "Espelho Bronze": "3.376",
+          "Lâmina Tipo 1 / Laca": "3.155",
+          "Lâmina Nogueira /white Champagne": "3.471",
+          "Vidro Extra Clear pintado": "3.554"
+        }
+      },
+      {
+        "Descricao": "REF 70331 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "70X23h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.497",
+          "Espelho Prata": "3.556",
+          "Espelho Bronze": "3.645",
+          "Lâmina Tipo 1 / laca": "3.257",
+          "Lâmina Nogueira /white Champagne": "3.502",
+          "Vidro Extra Clear pintado": "3.738"
+        }
+      },
+      {
+        "Descricao": "REF 70335 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "70x29h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.562",
+          "Espelho Prata": "3.625",
+          "Espelho Bronze": "3.710",
+          "Lâmina Tipo 1 / laca": "3.323",
+          "Lâmina Nogueira /white Champagne": "3.575",
+          "Vidro Extra Clear pintado": "3.804"
+        }
+      },
+      {
+        "Descricao": "REF 70339 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "90x23h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.908",
+          "Espelho Prata": "4.013",
+          "Espelho Bronze": "4.133",
+          "Lâmina Tipo 1 / laca": "3.908",
+          "Lâmina Nogueira /white Champagne": "4.217",
+          "Vidro Extra Clear pintado": "4.307"
+        }
+      },
+      {
+        "Descricao": "REF 70343 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "90x29h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.974",
+          "Espelho Prata": "4.081",
+          "Espelho Bronze": "4.197",
+          "Lâmina Tipo 1 / laca": "3.974",
+          "Lâmina Nogueira /white Champagne": "4.291",
+          "Vidro Extra Clear pintado": "4.375"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO AMPLE REDONDA",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 70330 - BASE PÉS PINTADOS",
+        "Medidas": "70X23h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "2.677",
+          "Espelho Prata": "2.736",
+          "Espelho Bronze": "2.825",
+          "Lâmina Tipo 1 / Laca": "2.435",
+          "Lâmina Nogueira /white Champagne": "2.680",
+          "Vidro Extra Clear pintado": "2.916"
+        }
+      },
+      {
+        "Descricao": "REF 70334 - BASE PÉS PINTADOS",
+        "Medidas": "70x29h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "2.741",
+          "Espelho Prata": "2.802",
+          "Espelho Bronze": "2.890",
+          "Lâmina Tipo 1 / Laca": "2.503",
+          "Lâmina Nogueira /white Champagne": "2.753",
+          "Vidro Extra Clear pintado": "2.981"
+        }
+      },
+      {
+        "Descricao": "REF 70338 - BASE PÉS PINTADOS",
+        "Medidas": "90x23h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.088",
+          "Espelho Prata": "3.192",
+          "Espelho Bronze": "3.311",
+          "Lâmina Tipo 1 / Laca": "3.088",
+          "Lâmina Nogueira /white Champagne": "3.397",
+          "Vidro Extra Clear pintado": "3.487"
+        }
+      },
+      {
+        "Descricao": "REF 70342 - BASE PÉS PINTADOS",
+        "Medidas": "90x29h",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.155",
+          "Espelho Prata": "3.259",
+          "Espelho Bronze": "3.376",
+          "Lâmina Tipo 1 / Laca": "3.155",
+          "Lâmina Nogueira /white Champagne": "3.471",
+          "Vidro Extra Clear pintado": "3.554"
+        }
+      },
+      {
+        "Descricao": "REF 70331 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "70X23h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.497",
+          "Espelho Prata": "3.556",
+          "Espelho Bronze": "3.645",
+          "Lâmina Tipo 1 / laca": "3.257",
+          "Lâmina Nogueira /white Champagne": "3.502",
+          "Vidro Extra Clear pintado": "3.738"
+        }
+      },
+      {
+        "Descricao": "REF 70335 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "70x29h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.562",
+          "Espelho Prata": "3.625",
+          "Espelho Bronze": "3.710",
+          "Lâmina Tipo 1 / laca": "3.323",
+          "Lâmina Nogueira /white Champagne": "3.575",
+          "Vidro Extra Clear pintado": "3.804"
+        }
+      },
+      {
+        "Descricao": "REF 70339 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "90x23h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.908",
+          "Espelho Prata": "4.013",
+          "Espelho Bronze": "4.133",
+          "Lâmina Tipo 1 / laca": "3.908",
+          "Lâmina Nogueira /white Champagne": "4.217",
+          "Vidro Extra Clear pintado": "4.307"
+        }
+      },
+      {
+        "Descricao": "REF 70343 - BASE PÉS LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "90x29h",
+        "Precos": {
+          "Tampo Vidro Pintado": "3.974",
+          "Espelho Prata": "4.081",
+          "Espelho Bronze": "4.197",
+          "Lâmina Tipo 1 / laca": "3.974",
+          "Lâmina Nogueira /white Champagne": "4.291",
+          "Vidro Extra Clear pintado": "4.375"
+        }
+      },
+      {
+        "Descricao": "REF 170354 - BASE PES PINTADOS",
+        "Medidas": "135X60X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.401",
+          "Espelho Prata": "3.477",
+          "Espelho Bronze": "3.606",
+          "Lâmina Tipo 1 / Laca": "3.013",
+          "Lâmina Nogueira /white Champagne": "3.313",
+          "Vidro Extra Clear pintado": "3.802"
+        }
+      },
+      {
+        "Descricao": "REF 170358 - BASE PES PINTADOS",
+        "Medidas": "135X60X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.467",
+          "Espelho Prata": "3.542",
+          "Espelho Bronze": "3.672",
+          "Lâmina Tipo 1 / Laca": "3.080",
+          "Lâmina Nogueira /white Champagne": "3.388",
+          "Vidro Extra Clear pintado": "3.868"
+        }
+      },
+      {
+        "Descricao": "REF 170355 - BASE PES PINTADOS",
+        "Medidas": "180X60X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.939",
+          "Espelho Prata": "4.015",
+          "Espelho Bronze": "4.177",
+          "Lâmina Tipo 1 / Laca": "3.420",
+          "Lâmina Nogueira /white Champagne": "3.761",
+          "Vidro Extra Clear pintado": "4.470"
+        }
+      },
+      {
+        "Descricao": "REF 170359 - BASE PES PINTADOS",
+        "Medidas": "180X60X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.002",
+          "Espelho Prata": "4.082",
+          "Espelho Bronze": "4.242",
+          "Lâmina Tipo 1 / Laca": "3.486",
+          "Lâmina Nogueira /white Champagne": "3.834",
+          "Vidro Extra Clear pintado": "4.533"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO AMPLE RETANGULAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_67.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 170354 - BASE PES PINTADOS",
+        "Medidas": "135X60X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.401",
+          "Espelho Prata": "3.477",
+          "Espelho Bronze": "3.606",
+          "Lâmina Tipo 1 / Laca": "3.013",
+          "Lâmina Nogueira /white Champagne": "3.313",
+          "Vidro Extra Clear pintado": "3.802"
+        }
+      },
+      {
+        "Descricao": "REF 170358 - BASE PES PINTADOS",
+        "Medidas": "135X60X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.467",
+          "Espelho Prata": "3.542",
+          "Espelho Bronze": "3.672",
+          "Lâmina Tipo 1 / Laca": "3.080",
+          "Lâmina Nogueira /white Champagne": "3.388",
+          "Vidro Extra Clear pintado": "3.868"
+        }
+      },
+      {
+        "Descricao": "REF 170355 - BASE PES PINTADOS",
+        "Medidas": "180X60X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.939",
+          "Espelho Prata": "4.015",
+          "Espelho Bronze": "4.177",
+          "Lâmina Tipo 1 / Laca": "3.420",
+          "Lâmina Nogueira /white Champagne": "3.761",
+          "Vidro Extra Clear pintado": "4.470"
+        }
+      },
+      {
+        "Descricao": "REF 170359 - BASE PES PINTADOS",
+        "Medidas": "180X60X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.002",
+          "Espelho Prata": "4.082",
+          "Espelho Bronze": "4.242",
+          "Lâmina Tipo 1 / Laca": "3.486",
+          "Lâmina Nogueira /white Champagne": "3.834",
+          "Vidro Extra Clear pintado": "4.533"
+        }
+      },
+      {
+        "Descricao": "REF 70354 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "135X60X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.907",
+          "Espelho Prata": "3.981",
+          "Espelho Bronze": "4.109",
+          "Lâmina Tipo 1 / Laca": "3.518",
+          "Lâmina Nogueira /white Champagne": "3.819",
+          "Vidro Extra Clear pintado": "4.305"
+        }
+      },
+      {
+        "Descricao": "REF 70358 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "135X60X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "3.973",
+          "Espelho Prata": "4.048",
+          "Espelho Bronze": "4.178",
+          "Lâmina Tipo 1 / Laca": "3.586",
+          "Lâmina Nogueira /white Champagne": "3.894",
+          "Vidro Extra Clear pintado": "4.374"
+        }
+      },
+      {
+        "Descricao": "REF 70355 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "180X60X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.444",
+          "Espelho Prata": "4.521",
+          "Espelho Bronze": "4.683",
+          "Lâmina Tipo 1 / Laca": "3.925",
+          "Lâmina Nogueira /white Champagne": "4.267",
+          "Vidro Extra Clear pintado": "4.975"
+        }
+      },
+      {
+        "Descricao": "REF 70359 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "180X60X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.508",
+          "Espelho Prata": "4.587",
+          "Espelho Bronze": "4.748",
+          "Lâmina Tipo 1 / Laca": "3.992",
+          "Lâmina Nogueira /white Champagne": "4.340",
+          "Vidro Extra Clear pintado": "5.038"
+        }
+      },
+      {
+        "Descricao": "REF 70394 - BASE PES PINTADOS",
+        "Medidas": "120X90X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.202",
+          "Espelho Prata": "4.303",
+          "Espelho Bronze": "4.566",
+          "Lâmina Tipo 1 / Laca": "3.581",
+          "Lâmina Nogueira /white Champagne": "3.939",
+          "Vidro Extra Clear pintado": "4.653"
+        }
+      },
+      {
+        "Descricao": "REF 70398 - BASE PES PINTADOS",
+        "Medidas": "120X90X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.268",
+          "Espelho Prata": "4.800",
+          "Espelho Bronze": "4.630",
+          "Lâmina Tipo 1 / Laca": "3.647",
+          "Lâmina Nogueira /white Champagne": "4.012",
+          "Vidro Extra Clear pintado": "4.720"
+        }
+      },
+      {
+        "Descricao": "REF 70402 - BASE PES PINTADOS",
+        "Medidas": "145X120X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.909",
+          "Espelho Prata": "5.086",
+          "Espelho Bronze": "5.303",
+          "Lâmina Tipo 1 / Laca": "3.977",
+          "Lâmina Nogueira /white Champagne": "4.375",
+          "Vidro Extra Clear pintado": "5.636"
+        }
+      },
+      {
+        "Descricao": "REF 70406 - BASE PES PINTADOS",
+        "Medidas": "145X120X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.756",
+          "Espelho Prata": "5.150",
+          "Espelho Bronze": "5.368",
+          "Lâmina Tipo 1 / Laca": "4.043",
+          "Lâmina Nogueira /white Champagne": "4.445",
+          "Vidro Extra Clear pintado": "5.485"
+        }
+      },
+      {
+        "Descricao": "REF 600381 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "120X90X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.970",
+          "Espelho Prata": "5.069",
+          "Espelho Bronze": "5.332",
+          "Lâmina Tipo 1 / Laca": "4.348",
+          "Lâmina Nogueira /white Champagne": "4.707",
+          "Vidro Extra Clear pintado": "5.421"
+        }
+      },
+      {
+        "Descricao": "REF 600382 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "120X90X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "5.036",
+          "Espelho Prata": "5.568",
+          "Espelho Bronze": "5.397",
+          "Lâmina Tipo 1 / Laca": "4.414",
+          "Lâmina Nogueira /white Champagne": "4.780",
+          "Vidro Extra Clear pintado": "5.487"
+        }
+      },
+      {
+        "Descricao": "REF 600383 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "145X120X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "5.676",
+          "Espelho Prata": "5.853",
+          "Espelho Bronze": "6.069",
+          "Lâmina Tipo 1 / Laca": "4.743",
+          "Lâmina Nogueira /white Champagne": "5.143",
+          "Vidro Extra Clear pintado": "6.402"
+        }
+      },
+      {
+        "Descricao": "REF 600384 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "145X120X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "5.523",
+          "Espelho Prata": "5.917",
+          "Espelho Bronze": "6.136",
+          "Lâmina Tipo 1 / Laca": "4.809",
+          "Lâmina Nogueira /white Champagne": "5.214",
+          "Vidro Extra Clear pintado": "6.254"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO AMPLE TRIANGULAR",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 70394 - BASE PES PINTADOS",
+        "Medidas": "120X90X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.202",
+          "Espelho Prata": "4.303",
+          "Espelho Bronze": "4.566",
+          "Lâmina Tipo 1 / Laca": "3.581",
+          "Lâmina Nogueira /white Champagne": "3.939",
+          "Vidro Extra Clear pintado": "4.653"
+        }
+      },
+      {
+        "Descricao": "REF 70398 - BASE PES PINTADOS",
+        "Medidas": "120X90X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.268",
+          "Espelho Prata": "4.800",
+          "Espelho Bronze": "4.630",
+          "Lâmina Tipo 1 / Laca": "3.647",
+          "Lâmina Nogueira /white Champagne": "4.012",
+          "Vidro Extra Clear pintado": "4.720"
+        }
+      },
+      {
+        "Descricao": "REF 70402 - BASE PES PINTADOS",
+        "Medidas": "145X120X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.909",
+          "Espelho Prata": "5.086",
+          "Espelho Bronze": "5.303",
+          "Lâmina Tipo 1 / Laca": "3.977",
+          "Lâmina Nogueira /white Champagne": "4.375",
+          "Vidro Extra Clear pintado": "5.636"
+        }
+      },
+      {
+        "Descricao": "REF 70406 - BASE PES PINTADOS",
+        "Medidas": "145X120X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.756",
+          "Espelho Prata": "5.150",
+          "Espelho Bronze": "5.368",
+          "Lâmina Tipo 1 / Laca": "4.043",
+          "Lâmina Nogueira /white Champagne": "4.445",
+          "Vidro Extra Clear pintado": "5.485"
+        }
+      },
+      {
+        "Descricao": "REF 600381 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "120X90X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "4.970",
+          "Espelho Prata": "5.069",
+          "Espelho Bronze": "5.332",
+          "Lâmina Tipo 1 / Laca": "4.348",
+          "Lâmina Nogueira /white Champagne": "4.707",
+          "Vidro Extra Clear pintado": "5.421"
+        }
+      },
+      {
+        "Descricao": "REF 600382 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "120X90X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "5.036",
+          "Espelho Prata": "5.568",
+          "Espelho Bronze": "5.397",
+          "Lâmina Tipo 1 / Laca": "4.414",
+          "Lâmina Nogueira /white Champagne": "4.780",
+          "Vidro Extra Clear pintado": "5.487"
+        }
+      },
+      {
+        "Descricao": "REF 600383 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "145X120X23",
+        "Precos": {
+          "Tampo  Vidro Pintado": "5.676",
+          "Espelho Prata": "5.853",
+          "Espelho Bronze": "6.069",
+          "Lâmina Tipo 1 / Laca": "4.743",
+          "Lâmina Nogueira /white Champagne": "5.143",
+          "Vidro Extra Clear pintado": "6.402"
+        }
+      },
+      {
+        "Descricao": "REF 600384 - BASE PES LAMINADO EXTERNO E PINTADO INTERNO",
+        "Medidas": "145X120X29",
+        "Precos": {
+          "Tampo  Vidro Pintado": "5.523",
+          "Espelho Prata": "5.917",
+          "Espelho Bronze": "6.136",
+          "Lâmina Tipo 1 / Laca": "4.809",
+          "Lâmina Nogueira /white Champagne": "5.214",
+          "Vidro Extra Clear pintado": "6.254"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO GOTA REDONDA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_310.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO GOTA TRIANGULAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_331.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO IACHO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_435.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO KAR COM RODAS",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO KAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_496.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO MONTE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_614.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO ORIGEM",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_627.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO PEAO BANDEJA INFERIOR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_642.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO PEAO BANDEJA SUPERIOR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_654.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO PEAO CUBO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_665.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO PEAO VIDRO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_674.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO REGIA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_715.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF Módulo 1 -",
+        "Medidas": "REF 210330",
+        "Precos": {
+          "Laminado  Tipo 1": "2.463",
+          "Laminado Nogueira / white Champagne": "2.638",
+          "Lacas": "2.318"
+        }
+      },
+      {
+        "Descricao": "REF Módulo 2 -",
+        "Medidas": "REF 210331",
+        "Precos": {
+          "Laminado  Tipo 1": "2.580",
+          "Laminado Nogueira / white Champagne": "2.773",
+          "Lacas": "2.526"
+        }
+      },
+      {
+        "Descricao": "REF Módulo 3 -",
+        "Medidas": "REF 210332",
+        "Precos": {
+          "Laminado  Tipo 1": "2.640",
+          "Laminado Nogueira / white Champagne": "2.824",
+          "Lacas": "2.554"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Centro",
+    "Nome": "MESA CENTRO SIXTY",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Centro_749.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas de Jantar",
+    "Nome": "MESA JANTAR ALPHA REDONDA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_de_Jantar_4.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9400 - BASE",
+        "Medidas": "110 Ø PARA TAMPO 120 Ø X 76",
+        "Precos": {
+          "INOX POLIDO": "7.480",
+          "INOX TONALIZADO": "7.830"
+        }
+      },
+      {
+        "Descricao": "TAMPO - VIA LACTEA",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "3.185",
+          "140 Ø": "4.338"
+        }
+      },
+      {
+        "Descricao": "TAMPO - BRANCO PARANA POLIDO",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "7.177",
+          "140 Ø": "9.768"
+        }
+      },
+      {
+        "Descricao": "TAMPO - BRANCO PARANA ESCOVADO",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "7.220",
+          "140 Ø": "9.790"
+        }
+      },
+      {
+        "Descricao": "TAMPO - TRAVERTINO ROMANO",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "5.403",
+          "140 Ø": "7.354"
+        }
+      },
+      {
+        "Descricao": "TAMPO - CARRARA",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "7.600",
+          "140 Ø": "10.345"
+        }
+      },
+      {
+        "Descricao": "TAMPO - VERDE GUATEMALA",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "6.169",
+          "140 Ø": "8.397"
+        }
+      },
+      {
+        "Descricao": "TAMPO - MATRIX",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "8.591",
+          "140 Ø": "12.238"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "8.970",
+          "136 Ø": "9.680",
+          "150 Ø": "10.290",
+          "160 Ø": "10.800"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "9.830",
+          "136 Ø": "10.520",
+          "150 Ø": "11.310",
+          "160 Ø": "11.890"
+        }
+      },
+      {
+        "Descricao": "TAMPO - MDF COM VIDRO PINTADO COLADO 4 MM",
+        "Medidas": "",
+        "Precos": {
+          "120 Ø": "9.992",
+          "136 Ø": "10.650",
+          "150 Ø": "11.480",
+          "160 Ø": "12.100"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas de Jantar",
+    "Nome": "MESA JANTAR ALPHA OVAL",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_de_Jantar_33.png",
+    "Variantes": [
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "180X100": "11.952",
+          "200X100": "13.000",
+          "220X120": "14.778",
+          "240X120": "15.638",
+          "270X120": "16.792"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "180X100": "12.252",
+          "200X100": "13.400",
+          "220X120": "15.278",
+          "240X120": "16.138",
+          "270X120": "17.392"
+        }
+      },
+      {
+        "Descricao": "TAMPO - MDF COM VIDRO PINTADO COLADO 4 MM",
+        "Medidas": "",
+        "Precos": {
+          "180X100": "12.610",
+          "200X100": "13.760",
+          "220X120": "15.754",
+          "240X120": "16.642",
+          "270X120": "17.586"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas de Jantar",
+    "Nome": "MESA JANTAR EVANS",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 9416 - BASE",
+        "Medidas": "LÂMINA TIPO 1",
+        "Precos": {
+          "300X120X76": "8.566"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "8.566",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "8.840",
+          "VIDRO PINTADO COLADO 4MM": "9.206"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "8.791",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "10.432",
+          "VIDRO PINTADO COLADO 4MM": "10.866"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "7.260",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "7.490",
+          "VIDRO PINTADO COLADO 4MM": "7.768"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "7.450",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "7.658",
+          "VIDRO PINTADO COLADO 4MM": "7.998"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "6.534",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "6.741",
+          "VIDRO PINTADO COLADO 4MM": "6.992"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "6.710",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "6.894",
+          "VIDRO PINTADO COLADO 4MM": "7.198"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "5.880",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "6.066",
+          "VIDRO PINTADO COLADO 4MM": "6.292"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "6.039",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "6.200",
+          "VIDRO PINTADO COLADO 4MM": "6.478"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "8.348",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "8.614",
+          "VIDRO PINTADO COLADO 4MM": "9.634"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "8.568",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "8.862",
+          "VIDRO PINTADO COLADO 4MM": "9.890"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas de Jantar",
+    "Nome": "MESA JANTAR EVANS REDONDA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_de_Jantar_355.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9420 - BASE",
+        "Medidas": "LÂMINA TIPO 1",
+        "Precos": {
+          "180 Ø X 76 GIRATÓRIA DE 100 Ø": "8.348"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "8.348",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "8.614",
+          "VIDRO PINTADO COLADO 4MM": "9.634"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "8.568",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "8.862",
+          "VIDRO PINTADO COLADO 4MM": "9.890"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 1",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "7.848",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "8.098",
+          "VIDRO PINTADO COLADO 4MM": "8.672"
+        }
+      },
+      {
+        "Descricao": "TAMPO - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "",
+        "Precos": {
+          "LÂMINA TIPO 1": "8.034",
+          "LÂMINA TIPO 2 LACA FOSCO - MICROTEXTURA": "8.330",
+          "VIDRO PINTADO COLADO 4MM": "8.910"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas de Jantar",
+    "Nome": "MESA JANTAR FORT",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_de_Jantar_371.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9422 - BASE",
+        "Medidas": "PÉS INOX TONALIZADO REQUADRO PINTADO",
+        "Precos": {
+          "360x120X76": "8.800",
+          "300x120X76": "8.400",
+          "240x120X76": "8.200"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas de Jantar",
+    "Nome": "MESA JANTAR RAGAZZA TAMPO DE VIDRO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_de_Jantar_868.jpg",
+    "Variantes": [
+      {
+        "Descricao": "TAMPO - Tampo MDF C/Vidro Extra Clear",
+        "Medidas": "",
+        "Precos": {
+          "R$ 5.823": "7.017",
+          "R$ 6.428": "7.879",
+          "R$ 6.821": "8.470",
+          "R$ 9.209": "11.295"
+        }
+      },
+      {
+        "Descricao": "TAMPO - Tampo MDF C/Vidro Extra Clear",
+        "Medidas": "",
+        "Precos": {
+          "R$ 6.625": "7.817",
+          "R$ 7.211": "8.661",
+          "R$ 7.422": "9.071",
+          "R$ 10.019": "12.106"
+        }
+      },
+      {
+        "Descricao": "TAMPO - Tampo MDF C/Vidro Extra Clear",
+        "Medidas": "",
+        "Precos": {
+          "R$ 7.798": "8.988",
+          "R$ 8.383": "9.833",
+          "R$ 8.595": "10.243",
+          "R$ 11.603": "13.691"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL BENT REDONDA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_7.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9300 - PRETO VIA LACTEA",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.387",
+          "INOX POLIDO": "2.237"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - BRANCO PARANÁ POLIDO",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.192",
+          "INOX POLIDO": "3.042"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - BRANCO PARANA ESCOVADO",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.206",
+          "INOX POLIDO": "3.056"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - TRAVERTINO ROMANO",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.828",
+          "INOX POLIDO": "2.678"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - CARRARA",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.255",
+          "INOX POLIDO": "3.105"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - VERDE GUATEMALA",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.989",
+          "INOX POLIDO": "2.839"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - MATRIX",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.556",
+          "INOX POLIDO": "3.406"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - LÂMINA TIPO 1",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.128",
+          "INOX POLIDO": "1.978"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.190",
+          "INOX POLIDO": "2.040"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - VIDRO 10 MM INCOLOR",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.072",
+          "INOX POLIDO": "1.922"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - VIDRO BRONZE 10MM",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.350",
+          "INOX POLIDO": "2.200"
+        }
+      },
+      {
+        "Descricao": "REF 9300 - VIDRO FUME 8MM",
+        "Medidas": "47ØX47X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.076",
+          "INOX POLIDO": "1.926"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - PRETO VIA LACTEA",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.367",
+          "INOX POLIDO": "2.217"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - BRANCO PARANÁ POLIDO",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.172",
+          "INOX POLIDO": "3.022"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - BRANCO PARANA ESCOVADO",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.186",
+          "INOX POLIDO": "3.036"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - TRAVERTINO ROMANO",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.808",
+          "INOX POLIDO": "2.658"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - CARRARA",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.235",
+          "INOX POLIDO": "3.085"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - VERDE GUATEMALA",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.969",
+          "INOX POLIDO": "2.819"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - MATRIX",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.536",
+          "INOX POLIDO": "3.386"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - LÂMINA TIPO 1",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.108",
+          "INOX POLIDO": "1.958"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.170",
+          "INOX POLIDO": "2.020"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - VIDRO 10 MM INCOLOR",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.052",
+          "INOX POLIDO": "1.902"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - VIDRO BRONZE 10MM",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.330",
+          "INOX POLIDO": "2.180"
+        }
+      },
+      {
+        "Descricao": "REF 9301 - VIDRO FUME 8MM",
+        "Medidas": "47ØX47X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.056",
+          "INOX POLIDO": "1.906"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - PRETO VIA LACTEA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.387",
+          "INOX POLIDO": "2.237"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - BRANCO PARANÁ POLIDO",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.192",
+          "INOX POLIDO": "3.042"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - BRANCO PARANA ESCOVADO",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.206",
+          "INOX POLIDO": "3.056"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - TRAVERTINO ROMANO",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.828",
+          "INOX POLIDO": "2.678"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - CARRARA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.255",
+          "INOX POLIDO": "3.105"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VERDE GUATEMALA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.989",
+          "INOX POLIDO": "2.839"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - MATRIX",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.556",
+          "INOX POLIDO": "3.406"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - LÂMINA TIPO 1",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.128",
+          "INOX POLIDO": "1.978"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.190",
+          "INOX POLIDO": "2.040"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VIDRO 10 MM INCOLOR",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.072",
+          "INOX POLIDO": "1.922"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VIDRO BRONZE 10MM",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.350",
+          "INOX POLIDO": "2.200"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VIDRO FUME 8MM",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.076",
+          "INOX POLIDO": "1.926"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL BENT ORGANICA",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 9302 - PRETO VIA LACTEA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.387",
+          "INOX POLIDO": "2.237"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - BRANCO PARANÁ POLIDO",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.192",
+          "INOX POLIDO": "3.042"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - BRANCO PARANA ESCOVADO",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.206",
+          "INOX POLIDO": "3.056"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - TRAVERTINO ROMANO",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.828",
+          "INOX POLIDO": "2.678"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - CARRARA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.255",
+          "INOX POLIDO": "3.105"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VERDE GUATEMALA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.989",
+          "INOX POLIDO": "2.839"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - MATRIX",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "3.556",
+          "INOX POLIDO": "3.406"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - LÂMINA TIPO 1",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.128",
+          "INOX POLIDO": "1.978"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.190",
+          "INOX POLIDO": "2.040"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VIDRO 10 MM INCOLOR",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.072",
+          "INOX POLIDO": "1.922"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VIDRO BRONZE 10MM",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.350",
+          "INOX POLIDO": "2.200"
+        }
+      },
+      {
+        "Descricao": "REF 9302 - VIDRO FUME 8MM",
+        "Medidas": "48X48X56 ALTA",
+        "Precos": {
+          "INOX TONALIZADO": "2.076",
+          "INOX POLIDO": "1.926"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - PRETO VIA LACTEA",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.367",
+          "INOX POLIDO": "2.217"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - BRANCO PARANA POLIDO",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.172",
+          "INOX POLIDO": "3.022"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - BRANCO PARANA ESCOVADO",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.186",
+          "INOX POLIDO": "3.036"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - TRAVERTINO ROMANO",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.808",
+          "INOX POLIDO": "2.658"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - CARRARA",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.235",
+          "INOX POLIDO": "3.085"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - VERDE GUATEMALA",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.969",
+          "INOX POLIDO": "2.819"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - MATRIX",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "3.536",
+          "INOX POLIDO": "3.386"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - LÂMINA TIPO 1",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.108",
+          "INOX POLIDO": "1.958"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - LÂMINA TIPO 2 LACA MICROTEXTURA",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.170",
+          "INOX POLIDO": "2.020"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - VIDRO 10 MM INCOLOR",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.052",
+          "INOX POLIDO": "1.902"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - VIDRO BRONZE 10MM",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.330",
+          "INOX POLIDO": "2.180"
+        }
+      },
+      {
+        "Descricao": "REF 9303 - VIDRO FUME 8MM",
+        "Medidas": "48X48X41 BAIXA",
+        "Precos": {
+          "INOX TONALIZADO": "2.056",
+          "INOX POLIDO": "1.906"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL BRUT",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_74.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9305 - PRETO VIA LACTEA",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.230"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - BRANCO PARANA POLIDO",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.360"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - BRANCO PARANA ESCOVADO",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.380"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - TRAVERTINO ROMANO",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.348"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - CARRARA",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.550"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - VERDE GUATEMALA",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.484"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - MATRIX",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.780"
+        }
+      },
+      {
+        "Descricao": "REF 9306 - TAMPO MADEIRA",
+        "Medidas": "DIAMETRO 60 Ø X 68",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.590",
+          "INOX POLIDO": "1.820"
+        }
+      },
+      {
+        "Descricao": "REF 9307 - TAMPO MADEIRA",
+        "Medidas": "DIAMETRO 45 Ø X 63",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.190",
+          "INOX POLIDO": "1.470"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL BUZIOS",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_100.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9305 - PRETO VIA LACTEA",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.230"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - BRANCO PARANA POLIDO",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.360"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - BRANCO PARANA ESCOVADO",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.380"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - TRAVERTINO ROMANO",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.348"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - CARRARA",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.550"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - VERDE GUATEMALA",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.484"
+        }
+      },
+      {
+        "Descricao": "REF 9305 - MATRIX",
+        "Medidas": "AÇO CARBONO PINTADO",
+        "Precos": {
+          "VIDRO INCOLOR E FUME 10 MM": "1.780"
+        }
+      },
+      {
+        "Descricao": "REF 9306 - TAMPO MADEIRA",
+        "Medidas": "DIAMETRO 60 Ø X 68",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.590",
+          "INOX POLIDO": "1.820"
+        }
+      },
+      {
+        "Descricao": "REF 9307 - TAMPO MADEIRA",
+        "Medidas": "DIAMETRO 45 Ø X 63",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.190",
+          "INOX POLIDO": "1.470"
+        }
+      },
+      {
+        "Descricao": "REF 9309 - 25Øx61",
+        "Medidas": "ALTA",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.020",
+          "INOX POLIDO": "1.120",
+          "IMOX TONALIZADO": "1.260"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL CIRCLE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_113.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9306 - TAMPO MADEIRA",
+        "Medidas": "DIAMETRO 60 Ø X 68",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.590",
+          "INOX POLIDO": "1.820"
+        }
+      },
+      {
+        "Descricao": "REF 9307 - TAMPO MADEIRA",
+        "Medidas": "DIAMETRO 45 Ø X 63",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.190",
+          "INOX POLIDO": "1.470"
+        }
+      },
+      {
+        "Descricao": "REF 9309 - 25Øx61",
+        "Medidas": "ALTA",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.020",
+          "INOX POLIDO": "1.120",
+          "IMOX TONALIZADO": "1.260"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL COM BASE DE MADEIRA MACIÇA, COLUNA AÇO CARBONO, INOX POLIDO OU TONALIZADO. TAMPO MADEIRA MACIÇA TINGIDA",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 9309 - 25Øx61",
+        "Medidas": "ALTA",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.020",
+          "INOX POLIDO": "1.120",
+          "IMOX TONALIZADO": "1.260"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL CRISTAL",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_125.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9309 - 25Øx61",
+        "Medidas": "ALTA",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.020",
+          "INOX POLIDO": "1.120",
+          "IMOX TONALIZADO": "1.260"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL DISK",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_138.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9309 - 25Øx61",
+        "Medidas": "ALTA",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.020",
+          "INOX POLIDO": "1.120",
+          "IMOX TONALIZADO": "1.260"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL DRINK",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_150.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL FIT",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_160.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL GRECIA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_177.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL LEVE DUPLA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_220.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9314 - EFEITO BRONZATO (Dourado)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "2.938"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - EFEITO MASSUNIM (Casca)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "3.840"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - EFEITO EFFETI PREDIAL (Concreto)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "2.280"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - LACA MICROTEXTURA",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "1.690"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL COM ESTRUTURA AÇO CARBONO PINTADO E TAMPO EM VIDRO ENCAIXADO",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 9314 - EFEITO BRONZATO (Dourado)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "2.938"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - EFEITO MASSUNIM (Casca)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "3.840"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - EFEITO EFFETI PREDIAL (Concreto)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "2.280"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - LACA MICROTEXTURA",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "1.690"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL MARESIAS",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_232.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 9314 - EFEITO BRONZATO (Dourado)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "2.938"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - EFEITO MASSUNIM (Casca)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "3.840"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - EFEITO EFFETI PREDIAL (Concreto)",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "2.280"
+        }
+      },
+      {
+        "Descricao": "REF 9314 - LACA MICROTEXTURA",
+        "Medidas": "DIAMETRO 60 Ø x 61",
+        "Precos": {
+          "R$ 2.690": "1.690"
+        }
+      },
+      {
+        "Descricao": "REF 9316 - COM CONTRA TAMPO",
+        "Medidas": "DIAMETRO 80 Ø X 75 ACRILICO 8MM",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "3.590",
+          "INOX POLIDO": "3.690"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL MAYA",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 9316 - COM CONTRA TAMPO",
+        "Medidas": "DIAMETRO 80 Ø X 75 ACRILICO 8MM",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "3.590",
+          "INOX POLIDO": "3.690"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL MAYLA - ALTA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_275.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9316 - COM CONTRA TAMPO",
+        "Medidas": "DIAMETRO 80 Ø X 75 ACRILICO 8MM",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "3.590",
+          "INOX POLIDO": "3.690"
+        }
+      },
+      {
+        "Descricao": "REF 9317 - COM CONTRA TAMPO",
+        "Medidas": "DIAMETRO 60 Ø X 61",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.850",
+          "INOX POLIDO": "1.920"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Lâmina Tipo 1",
+        "Medidas": "",
+        "Precos": {
+          "70493": "892",
+          "70495": "892"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laminado Nogueira /white Champagne",
+        "Medidas": "",
+        "Precos": {
+          "70493": "937",
+          "70495": "937"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laca",
+        "Medidas": "",
+        "Precos": {
+          "70493": "892",
+          "70495": "892"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL MAYLA - BAIXA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_293.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9317 - COM CONTRA TAMPO",
+        "Medidas": "DIAMETRO 60 Ø X 61",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.850",
+          "INOX POLIDO": "1.920"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Lâmina Tipo 1",
+        "Medidas": "",
+        "Precos": {
+          "70493": "892",
+          "70495": "892"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laminado Nogueira /white Champagne",
+        "Medidas": "",
+        "Precos": {
+          "70493": "937",
+          "70495": "937"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laca",
+        "Medidas": "",
+        "Precos": {
+          "70493": "892",
+          "70495": "892"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Lâmina Tipo 1",
+        "Medidas": "",
+        "Precos": {
+          "70499": "991",
+          "70501": "991"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laminado Nogueira /white Champagne",
+        "Medidas": "",
+        "Precos": {
+          "70499": "1.040",
+          "70501": "1.040"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laca",
+        "Medidas": "",
+        "Precos": {
+          "70499": "991",
+          "70501": "991"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL MINI",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_314.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Lâmina Tipo 1",
+        "Medidas": "",
+        "Precos": {
+          "70493": "892",
+          "70495": "892"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laminado Nogueira /white Champagne",
+        "Medidas": "",
+        "Precos": {
+          "70493": "937",
+          "70495": "937"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laca",
+        "Medidas": "",
+        "Precos": {
+          "70493": "892",
+          "70495": "892"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Lâmina Tipo 1",
+        "Medidas": "",
+        "Precos": {
+          "70499": "991",
+          "70501": "991"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laminado Nogueira /white Champagne",
+        "Medidas": "",
+        "Precos": {
+          "70499": "1.040",
+          "70501": "1.040"
+        }
+      },
+      {
+        "Descricao": "REFERÊNCIAS - Tampo Laca",
+        "Medidas": "",
+        "Precos": {
+          "70499": "991",
+          "70501": "991"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL NEAR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_344.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230072 - Tampo Laminado Tipo 1",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "1.880"
+        }
+      },
+      {
+        "Descricao": "REF 230072 - Tampo Laminado Tipo 2",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.141"
+        }
+      },
+      {
+        "Descricao": "REF 230072 - Tampo Vidro Pintado",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.145"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL OCA",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": [
+      {
+        "Descricao": "REF 230072 - Tampo Laminado Tipo 1",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "1.880"
+        }
+      },
+      {
+        "Descricao": "REF 230072 - Tampo Laminado Tipo 2",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.141"
+        }
+      },
+      {
+        "Descricao": "REF 230072 - Tampo Vidro Pintado",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.145"
+        }
+      },
+      {
+        "Descricao": "REF 230073 - Tampo Laminado Tipo 1",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "1.874"
+        }
+      },
+      {
+        "Descricao": "REF 230073 - Tampo Laminado Tipo 2",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.134"
+        }
+      },
+      {
+        "Descricao": "REF 230073 - Tampo Vidro Pintado",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.138"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL PALANQUE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_384.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230072 - Tampo Laminado Tipo 1",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "1.880"
+        }
+      },
+      {
+        "Descricao": "REF 230072 - Tampo Laminado Tipo 2",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.141"
+        }
+      },
+      {
+        "Descricao": "REF 230072 - Tampo Vidro Pintado",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.145"
+        }
+      },
+      {
+        "Descricao": "REF 230073 - Tampo Laminado Tipo 1",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "1.874"
+        }
+      },
+      {
+        "Descricao": "REF 230073 - Tampo Laminado Tipo 2",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.134"
+        }
+      },
+      {
+        "Descricao": "REF 230073 - Tampo Vidro Pintado",
+        "Medidas": "DIAM. 70X62",
+        "Precos": {
+          "Couro 1": "2.138"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL PILAO",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL PURE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_444.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9319 - PRETO VIA LACTEA",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.290",
+          "INOX POLIDO": "1.290"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - BRANCO PARANA POLIDO",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.480",
+          "INOX POLIDO": "1.480"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - BRANCO PARANA ESCOVADO",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.540",
+          "INOX POLIDO": "1.540"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - TRAVERTINO ROMANO",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.290",
+          "INOX POLIDO": "1.290"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - CARRARA",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.790",
+          "INOX POLIDO": "1.790"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - VERDE GUATEMALA",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.792",
+          "INOX POLIDO": "1.792"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - MATRIX",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.890",
+          "INOX POLIDO": "1.890"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL RIO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_458.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 9319 - PRETO VIA LACTEA",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.290",
+          "INOX POLIDO": "1.290"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - BRANCO PARANA POLIDO",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.480",
+          "INOX POLIDO": "1.480"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - BRANCO PARANA ESCOVADO",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.540",
+          "INOX POLIDO": "1.540"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - TRAVERTINO ROMANO",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.290",
+          "INOX POLIDO": "1.290"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - CARRARA",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.790",
+          "INOX POLIDO": "1.790"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - VERDE GUATEMALA",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.792",
+          "INOX POLIDO": "1.792"
+        }
+      },
+      {
+        "Descricao": "REF 9319 - MATRIX",
+        "Medidas": "ALTA: 25 Ø X 60                                                                                BAIXA: 25 Ø X 48",
+        "Precos": {
+          "AÇO CARBONO PINTADO": "1.890",
+          "INOX POLIDO": "1.890"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL SMALL",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_473.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL SMART",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_496.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL SMART COM VIDRO FUSING",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_525.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL TIME",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_569.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 600437 - Vidro 12mm",
+        "Medidas": "Medida 70Øx60h",
+        "Precos": {
+          "COMPLETA": "2.481"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL TUCA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_579.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 600437 - Vidro 12mm",
+        "Medidas": "Medida 70Øx60h",
+        "Precos": {
+          "COMPLETA": "2.481"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Mesas Lateral",
+    "Nome": "MESA LATERAL TRIÂNGULO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Mesas_Lateral_592.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 600437 - Vidro 12mm",
+        "Medidas": "Medida 70Øx60h",
+        "Precos": {
+          "COMPLETA": "2.481"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Namoradeira Chaise Recamier",
+    "Nome": "CHAISE COZY ESQUERDA",
+    "Descricao": "Medidas:         A: 80 cm         L: 182 cm       P: 123cm              AA: 44 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini__Namoradeira_Chaise_Recamier_6.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210080 SUPORTE DO TUBO AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.429",
+          "100 a 400": "4.752",
+          "500 a 700": "5.053",
+          "800 a 900": "5.377"
+        }
+      },
+      {
+        "Descricao": "REF 210081 SUPORTE DO TUBO AÇO CARBONO LAMINADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.666",
+          "100 a 400": "4.990",
+          "500 a 700": "5.291",
+          "800 a 900": "5.613"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Namoradeira Chaise Recamier",
+    "Nome": "CHAISE COZY DIREITA",
+    "Descricao": "Medidas:         A: 80 cm         L: 182 cm       P: 123cm              AA: 44 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini__Namoradeira_Chaise_Recamier_20.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210150 SUPORTE DO TUBO AÇO CARBONO PINTADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.429",
+          "100 a 400": "4.752",
+          "500 a 700": "5.053",
+          "800 a 900": "5.377"
+        }
+      },
+      {
+        "Descricao": "REF 210151 SUPORTE DO TUBO AÇO CARBONO LAMINADO",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.666",
+          "100 a 400": "4.990",
+          "500 a 700": "5.291",
+          "800 a 900": "5.613"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Namoradeira Chaise Recamier",
+    "Nome": "RECAMIER BONJOUR",
+    "Descricao": "Medidas:    A: 64cm    L: 200 cm    P: 72 cm      AA: 46 cm       AE: 64 cm ",
+    "ImagemPath": "imagens_jhovini\\jhovini__Namoradeira_Chaise_Recamier_36.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230080  Base Aço carbono Pintado - Todo Tecido",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "4.195",
+          "100 a 400": "4.417",
+          "500 a 700": "4.815",
+          "800 a 900": "5.437"
+        }
+      },
+      {
+        "Descricao": "REF 230080  Base Aço carbono Pintado - Assento Tecido e encosto couro 1",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "4.892",
+          "100 a 400": "5.057",
+          "500 a 700": "5.298",
+          "800 a 900": "5.788"
+        }
+      },
+      {
+        "Descricao": "REF 230080  Base Aço carbono Pintado - Assento Tecido e encosto couro 2",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "5.751",
+          "100 a 400": "5.916",
+          "500 a 700": "6.158",
+          "800 a 900": "6.651"
+        }
+      },
+      {
+        "Descricao": "REF 230081  Base Inox Polido - Todo Tecido",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "4.569",
+          "100 a 400": "4.824",
+          "500 a 700": "5.321",
+          "800 a 900": "5.984"
+        }
+      },
+      {
+        "Descricao": "REF 230081  Base Inox Polido - Assento Tecido e encosto couro 1",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "5.260",
+          "100 a 400": "5.464",
+          "500 a 700": "5.804",
+          "800 a 900": "6.327"
+        }
+      },
+      {
+        "Descricao": "REF 230081  Base Inox Polido - Assento Tecido e encosto couro 2",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "6.124",
+          "100 a 400": "6.323",
+          "500 a 700": "6.663",
+          "800 a 900": "7.197"
+        }
+      },
+      {
+        "Descricao": "REF 230082  Base Inox Tonalizado - Todo Tecido",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "4.696",
+          "100 a 400": "4.950",
+          "500 a 700": "5.448",
+          "800 a 900": "6.112"
+        }
+      },
+      {
+        "Descricao": "REF 230082  Base Inox Tonalizado - Assento Tecido e encosto couro 1",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "5.387",
+          "100 a 400": "5.590",
+          "500 a 700": "5.931",
+          "800 a 900": "6.454"
+        }
+      },
+      {
+        "Descricao": "REF 230082  Base Inox Tonalizado - Assento Tecido e encosto couro 2",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "6.251",
+          "100 a 400": "6.449",
+          "500 a 700": "6.790",
+          "800 a 900": "7.324"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Namoradeira Chaise Recamier",
+    "Nome": "ALMOFADAS RECAMIER BONJOUR",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONAS",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA ANA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_8.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA ANDORINHA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_25.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210370 - Base Inox Polido   Assento Encosto(corpo) em TECIDO e Almofadas Soltas  em COURO - Almofadas Couro 1",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.541",
+          "100 a 400": "2.617",
+          "500 a 700": "2.694",
+          "800 a 900": "2.844"
+        }
+      },
+      {
+        "Descricao": "REF 210370 - Base Inox Polido   Assento Encosto(corpo) em TECIDO e Almofadas Soltas  em COURO - Almofadas Couro 2",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.745",
+          "100 a 400": "2.820",
+          "500 a 700": "2.894",
+          "800 a 900": "2.999"
+        }
+      },
+      {
+        "Descricao": "REF 210371 - Base Inox Tonalizado Assento Encosto(corpo) em tecido e Almofadas Soltas  em COURO - Almofadas Couro 1",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.731",
+          "100 a 400": "2.808",
+          "500 a 700": "2.884",
+          "800 a 900": "3.034"
+        }
+      },
+      {
+        "Descricao": "REF 210371 - Base Inox Tonalizado Assento Encosto(corpo) em tecido e Almofadas Soltas  em COURO - Almofadas Couro 2",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.935",
+          "100 a 400": "3.011",
+          "500 a 700": "3.086",
+          "800 a 900": "3.189"
+        }
+      },
+      {
+        "Descricao": "REF 210372 - Base Aço Carbono Assento Encosto(corpo) em TECIDO e Almofadas Soltas  em COURO - Almofadas Couro 1",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.033",
+          "100 a 400": "2.109",
+          "500 a 700": "2.186",
+          "800 a 900": "2.335"
+        }
+      },
+      {
+        "Descricao": "REF 210372 - Base Aço Carbono Assento Encosto(corpo) em TECIDO e Almofadas Soltas  em COURO - Almofadas Couro 2",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.236",
+          "100 a 400": "2.312",
+          "500 a 700": "2.386",
+          "800 a 900": "2.490"
+        }
+      },
+      {
+        "Descricao": "REF 210373 - Base Inox Polido  Assento Encosto(corpo) em COURO  e Almofadas Soltas  em TECIDO - Corpo Couro 1",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.935",
+          "100 a 400": "2.973",
+          "500 a 700": "3.024",
+          "800 a 900": "3.100"
+        }
+      },
+      {
+        "Descricao": "REF 210373 - Base Inox Polido  Assento Encosto(corpo) em COURO  e Almofadas Soltas  em TECIDO - Corpo Couro 2",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.367",
+          "100 a 400": "3.418",
+          "500 a 700": "3.456",
+          "800 a 900": "3.544"
+        }
+      },
+      {
+        "Descricao": "REF 210374 - Base Inox Tonalizado Assento Encosto(corpo) em COURO  e Almofadas Soltas  em TECIDO - Corpo Couro 1",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.125",
+          "100 a 400": "3.164",
+          "500 a 700": "3.214",
+          "800 a 900": "3.290"
+        }
+      },
+      {
+        "Descricao": "REF 210374 - Base Inox Tonalizado Assento Encosto(corpo) em COURO  e Almofadas Soltas  em TECIDO - Corpo Couro 2",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.557",
+          "100 a 400": "3.608",
+          "500 a 700": "3.647",
+          "800 a 900": "3.736"
+        }
+      },
+      {
+        "Descricao": "REF 210375 - Base Aço Carbono Pintado                                                                                                   Assento Encosto(corpo) em COURO  e Almofadas Soltas  em TECIDO - Corpo Couro 1",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.427",
+          "100 a 400": "2.465",
+          "500 a 700": "2.516",
+          "800 a 900": "2.592"
+        }
+      },
+      {
+        "Descricao": "REF 210375 - Base Aço Carbono Pintado                                                                                                   Assento Encosto(corpo) em COURO  e Almofadas Soltas  em TECIDO - Corpo Couro 2",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.859",
+          "100 a 400": "2.910",
+          "500 a 700": "2.948",
+          "800 a 900": "3.036"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA ATENA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_64.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA BASE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_76.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA BECA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_89.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA BUTIA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_110.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA DROWSE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_121.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA GOYA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_148.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210383 - Base Aço Carbono                                                                                                                      Assento e Encosto parte Externa Tecido e Interna Couro",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "3.945",
+          "100 a 400": "4.079",
+          "500 a 700": "4.219",
+          "800 a 900": "4.497"
+        }
+      },
+      {
+        "Descricao": "REF 210383 - Base Aço Carbono                                                                                                                      Assento e Encosto parte Externa Tecido e Interna Couro",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.498",
+          "100 a 400": "4.635",
+          "500 a 700": "4.773",
+          "800 a 900": "5.052"
+        }
+      },
+      {
+        "Descricao": "REF 210384 - Base Aço Carbono                                                                                                                    Assento e Encosto parte Externa Couro e Interna Tecido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.228",
+          "100 a 400": "4.333",
+          "500 a 700": "4.432",
+          "800 a 900": "4.635"
+        }
+      },
+      {
+        "Descricao": "REF 210384 - Base Aço Carbono                                                                                                                    Assento e Encosto parte Externa Couro e Interna Tecido",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "4.991",
+          "100 a 400": "5.095",
+          "500 a 700": "5.194",
+          "800 a 900": "5.398"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA LAST",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_164.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA MOLDURA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_180.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA PETIT COZY ESQUERDA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_194.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA PETIT COZY DIREITA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_207.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA PLUMA BAIXA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_222.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA PLUMA ALTA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_244.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA POLLOCK",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_260.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA PRENDA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_268.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA ROBERTA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_281.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA ROLLER",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_303.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA ROLLER COM RODIZIOS",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_316.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA SOPRO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_338.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Poltronas",
+    "Nome": "POLTRONA WIDE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Poltronas_351.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Sofá Table",
+    "Nome": "SOFÁ TABLE VIAGGIO",
+    "Descricao": "",
+    "ImagemPath": "",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_5.jpg",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF BECA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_5.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210392 -",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.410",
+          "100 a 400": "1.452",
+          "500 a 700": "1.511",
+          "800 a 900": "1.649",
+          "Couro 1": "1.825",
+          "Couro 2": "2.020"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF BONJOUR",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_16.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230095 - Base Aço carbono Pintado                                                62x47x46",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "1.662",
+          "100 a 400": "1.735",
+          "500 a 700": "1.861",
+          "800 a 900": "1.957"
+        }
+      },
+      {
+        "Descricao": "REF 230096 - Base Inox Polido                                                                             62x47x46",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "1.955",
+          "100 a 400": "2.020",
+          "500 a 700": "2.115",
+          "800 a 900": "2.302"
+        }
+      },
+      {
+        "Descricao": "REF 230097 - Base Inox Tonalizado                                                                62x47x46",
+        "Medidas": "",
+        "Precos": {
+          "001 a 099": "2.031",
+          "100 a 400": "2.097",
+          "500 a 700": "2.191",
+          "800 a 900": "2.378"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF DROWSE",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_37.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210088 - Pés aço carbono Laminados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.057",
+          "100 a 400": "2.251",
+          "500 a 700": "2.473",
+          "800 a 900": "2.600",
+          "Couro 1": "2.834",
+          "Couro 2": "3.436"
+        }
+      },
+      {
+        "Descricao": "REF 210089 - Pés aço carbono Pintados",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.922",
+          "100 a 400": "2.042",
+          "500 a 700": "2.125",
+          "800 a 900": "2.244",
+          "Couro 1": "2.486",
+          "Couro 2": "3.084"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF ELEMENTO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_49.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 613250 - REDONDO DIAM.46X46h",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.265",
+          "100 a 400": "1.334",
+          "500 a 700": "1.417",
+          "800 a 900": "1.546",
+          "Couro 1": "1.841",
+          "Couro 2": "2.196"
+        }
+      },
+      {
+        "Descricao": "REF 613251 - QUADRADO 47X47X46h",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.276",
+          "100 a 400": "1.345",
+          "500 a 700": "1.426",
+          "800 a 900": "1.547",
+          "Couro 1": "1.851",
+          "Couro 2": "2.192"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF GOYA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_64.png",
+    "Variantes": [
+      {
+        "Descricao": "REF 230098 -",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.464",
+          "100 a 400": "1.499",
+          "500 a 700": "1.601",
+          "800 a 900": "1.718",
+          "Couro 1": "1.852",
+          "Couro 2": "2.154"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF IACHO",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_79.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 230099 - Todo Estofado",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "801",
+          "100 a 400": "821",
+          "500 a 700": "883",
+          "800 a 900": "969"
+        }
+      }
+    ]
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF ROLLER",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_93.png",
+    "Variantes": []
+  },
+  {
+    "Categoria": "Puff",
+    "Nome": "PUFF VIDA",
+    "Descricao": "",
+    "ImagemPath": "imagens_jhovini\\jhovini_Puff_106.jpg",
+    "Variantes": [
+      {
+        "Descricao": "REF 210393 - Base Inox Polido encosto lamina ou laca",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.211",
+          "100 a 400": "2.333",
+          "500 a 700": "2.422",
+          "800 a 900": "2.679"
+        }
+      },
+      {
+        "Descricao": "REF 210394 - Base Inox Tonalizado encosto lamina ou laca",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "2.433",
+          "100 a 400": "2.556",
+          "500 a 700": "2.646",
+          "800 a 900": "2.902"
+        }
+      },
+      {
+        "Descricao": "REF 210395 - Base Aço Carbono pintada encosto lamina ou laca",
+        "Medidas": "",
+        "Precos": {
+          "01-099": "1.766",
+          "100 a 400": "1.889",
+          "500 a 700": "1.978",
+          "800 a 900": "2.234"
+        }
+      }
+    ]
+  }
+]

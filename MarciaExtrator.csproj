@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="EPPlus" Version="7.0.10" />
     <PackageReference Include="PdfPig" Version="0.1.13" />
   </ItemGroup>
 
